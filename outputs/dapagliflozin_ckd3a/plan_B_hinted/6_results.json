@@ -1,0 +1,99 @@
+{
+ "assumed": {
+  "effect": 0.79,
+  "sd": 0.9,
+  "loss_rate": 0.05,
+  "n_evaluable_per_arm": 22.0,
+  "n_randomized_total": 48.0,
+  "alpha": 0.05
+ },
+ "designed_power": 0.8292728182700704,
+ "sd": {
+  "k": 31,
+  "basis": "all comparable",
+  "median": 0.7625624154705457,
+  "p10": 0.6277220893860536,
+  "p90": 0.9263676511002079,
+  "p_at_least_as_favorable": 0.8624542441000151,
+  "label": "Supported"
+ },
+ "effect": {
+  "phase2_raw": 0.79,
+  "phase2_se": 0.102,
+  "translation": {
+   "shift": -0.20145142056010695,
+   "extra_sd": 0.28313344992042627,
+   "shift_smd": -0.2641769597781706,
+   "extra_var_smd": 0.13785787153012696,
+   "method": "median shift, MAD-based spread",
+   "n_pairs": 110,
+   "n_programs": 34
+  },
+  "phase2_translated": 0.588548579439893,
+  "phase2_translated_sd": 0.3009460922887063,
+  "population_shift": "major",
+  "k_target": 1,
+  "k_general": 24,
+  "target_trials": [
+   "NCT01064414"
+  ],
+  "population_ratio": {
+   "ratio": 0.5324028940199604,
+   "se_log": 0.39275703560640324,
+   "target_mean": 0.3,
+   "k_target": 1,
+   "general_mean": 0.5634830376950442,
+   "k_general": 24
+  },
+  "phase2_carried_to_target": 0.31334496696513564,
+  "phase2_carried_sd": 0.202034041672601,
+  "prior": {
+   "basis": "none: Phase 2 result carried to the target population",
+   "k": 1
+  },
+  "posterior_mean": 0.31334496696513564,
+  "posterior_sd": 0.202034041672601,
+  "weight_on_phase2": 1.0,
+  "p80": [
+   0.05441813915753019,
+   0.5722717947727411
+  ],
+  "p_at_least_as_favorable": 0.00915519767694073,
+  "label": "Unsupported"
+ },
+ "loss": {
+  "k": 36,
+  "median": 0.10105854620419528,
+  "p_at_least_as_favorable": 0.05994342891168586,
+  "label": "Unsupported",
+  "caveat": "registry measure is 'did not complete the study'; the plan's definition may differ"
+ },
+ "placebo_response": {
+  "k": 28,
+  "median": -0.095,
+  "min": -0.47,
+  "max": 8.08
+ },
+ "realistic": {
+  "effect": 0.31334496696513564,
+  "effect_sd": 0.202034041672601,
+  "sd": 0.7625624154705457,
+  "loss_rate": 0.10105854620419528,
+  "n_evaluable_per_arm": 21.574594891099313
+ },
+ "assurance_realistic": 0.32259705341926204,
+ "power_at_realistic_point": 0.270808903458384,
+ "sensitivity": {
+  "effect -> evidence-based": 0.21033934873546128,
+  "sd -> evidence-based": 0.9300274534522179,
+  "loss -> evidence-based": 0.8219993237807877
+ },
+ "required": {
+  "target": 0.8,
+  "n_per_arm_for_target_power_at_realistic_effect": 93,
+  "n_randomized_total_power": 207,
+  "n_per_arm_for_target_assurance": 250,
+  "n_randomized_total_assurance": 557,
+  "max_assurance_any_n": 0.9300177193910294
+ }
+}

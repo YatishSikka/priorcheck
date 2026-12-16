@@ -1,0 +1,42 @@
+{
+ "differences": [
+  {
+   "factor": "Renal function",
+   "phase2": "Unspecified / broad T2DM population",
+   "phase3": "CKD 3A (eGFR 45-59 mL/min/1.73m2)",
+   "expected_effect_in_phase3": "smaller",
+   "strength": "strong",
+   "rationale": "SGLT2 inhibitors lower blood glucose by promoting urinary glucose excretion, which declines significantly as eGFR decreases.",
+   "knowledge": true
+  },
+  {
+   "factor": "Ethnicity / Region",
+   "phase2": "Japanese subjects",
+   "phase3": "General population (unrestricted ethnicity)",
+   "expected_effect_in_phase3": "smaller",
+   "strength": "weak",
+   "rationale": "Japanese T2DM populations frequently demonstrate greater HbA1c reductions with SGLT2 inhibitors compared to non-Asian populations.",
+   "knowledge": true
+  },
+  {
+   "factor": "Background therapy",
+   "phase2": "Strictly/relatively treatment naive or 1-2 low-dose OADs",
+   "phase3": "Stable anti-diabetic treatment regimen",
+   "expected_effect_in_phase3": "smaller",
+   "strength": "weak",
+   "rationale": "Treatment-naive subjects typically experience larger treatment effect sizes than patients established on ongoing background anti-diabetic therapy.",
+   "knowledge": true
+  },
+  {
+   "factor": "Baseline HbA1c upper limit",
+   "phase2": "HbA1c <=10% (or <=8% on low-dose OADs)",
+   "phase3": "HbA1c <=11%",
+   "expected_effect_in_phase3": "larger",
+   "strength": "weak",
+   "rationale": "A higher baseline HbA1c inclusion ceiling permits enrollment of patients with higher baseline values, providing greater scope for absolute HbA1c lowering.",
+   "knowledge": true
+  }
+ ],
+ "overall_shift": "major",
+ "summary": "The planned Phase 3 trial shifts to a moderate renal impairment population (CKD 3A), a broader non-Japanese population, and patients on established background therapies, which together are expected to substantially reduce the observed HbA1c-lowering efficacy of the SGLT2 inhibitor relative to the Phase 2 trial."
+}

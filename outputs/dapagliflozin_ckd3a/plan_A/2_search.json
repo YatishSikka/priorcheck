@@ -1,0 +1,942 @@
+{
+ "plan": {
+  "condition_terms": [
+   "type 2 diabetes",
+   "T2DM",
+   "type 2 diabetes mellitus",
+   "diabetes mellitus, type 2"
+  ],
+  "outcome_terms": [
+   "HbA1c",
+   "glycated hemoglobin",
+   "glycosylated hemoglobin",
+   "A1c",
+   "hemoglobin A1c"
+  ],
+  "drug_class_terms": [
+   "SGLT2",
+   "SGLT-2",
+   "sodium-glucose cotransporter",
+   "dapagliflozin",
+   "empagliflozin",
+   "canagliflozin",
+   "ertugliflozin",
+   "sotagliflozin",
+   "bexagliflozin",
+   "ipragliflozin",
+   "luseogliflozin",
+   "tofogliflozin"
+  ],
+  "population_terms": [
+   "renal impairment",
+   "kidney disease",
+   "chronic kidney disease",
+   "CKD",
+   "CKD 3",
+   "CKD 3A",
+   "eGFR",
+   "moderate renal",
+   "nephropathy"
+  ],
+  "rationale": "The planned Phase 3 trial evaluates dapagliflozin (an SGLT2 inhibitor) in patients with type 2 diabetes mellitus and moderate renal impairment (CKD Stage 3A) for glycemic efficacy measured by change in HbA1c at 24 weeks. To inform statistical assumptions regarding effect size, endpoint variance, placebo response, and dropout rates, searches need to capture prior randomized placebo-controlled trials of SGLT2 inhibitors in diabetic populations with renal impairment reporting HbA1c outcomes."
+ },
+ "scanned": 24445,
+ "n_candidates": 179,
+ "candidates": [
+  {
+   "nct": "NCT01193218",
+   "score": 4,
+   "posted": "2014-06-17"
+  },
+  {
+   "nct": "NCT01159600",
+   "score": 4,
+   "posted": "2014-06-17"
+  },
+  {
+   "nct": "NCT01210001",
+   "score": 4,
+   "posted": "2014-06-17"
+  },
+  {
+   "nct": "NCT01177813",
+   "score": 4,
+   "posted": "2014-06-16"
+  },
+  {
+   "nct": "NCT01164501",
+   "score": 4,
+   "posted": "2014-06-16"
+  },
+  {
+   "nct": "NCT01022112",
+   "score": 4,
+   "posted": "2014-06-05"
+  },
+  {
+   "nct": "NCT01064414",
+   "score": 4,
+   "posted": "2013-05-27"
+  },
+  {
+   "nct": "NCT01496430",
+   "score": 2,
+   "posted": "2015-05-06"
+  },
+  {
+   "nct": "NCT01149421",
+   "score": 2,
+   "posted": "2015-02-02"
+  },
+  {
+   "nct": "NCT01620489",
+   "score": 2,
+   "posted": "2014-10-30"
+  },
+  {
+   "nct": "NCT01472185",
+   "score": 2,
+   "posted": "2014-10-15"
+  },
+  {
+   "nct": "NCT01494987",
+   "score": 2,
+   "posted": "2014-09-01"
+  },
+  {
+   "nct": "NCT01340664",
+   "score": 2,
+   "posted": "2014-09-01"
+  },
+  {
+   "nct": "NCT00411411",
+   "score": 2,
+   "posted": "2014-08-13"
+  },
+  {
+   "nct": "NCT01191320",
+   "score": 2,
+   "posted": "2014-07-24"
+  },
+  {
+   "nct": "NCT00995345",
+   "score": 2,
+   "posted": "2014-06-26"
+  },
+  {
+   "nct": "NCT01370005",
+   "score": 2,
+   "posted": "2014-06-17"
+  },
+  {
+   "nct": "NCT00885118",
+   "score": 2,
+   "posted": "2014-06-16"
+  },
+  {
+   "nct": "NCT01195662",
+   "score": 2,
+   "posted": "2014-05-23"
+  },
+  {
+   "nct": "NCT00528372",
+   "score": 2,
+   "posted": "2014-05-14"
+  },
+  {
+   "nct": "NCT00736879",
+   "score": 2,
+   "posted": "2014-05-02"
+  },
+  {
+   "nct": "NCT00528879",
+   "score": 2,
+   "posted": "2014-05-02"
+  },
+  {
+   "nct": "NCT01137474",
+   "score": 2,
+   "posted": "2014-05-01"
+  },
+  {
+   "nct": "NCT01177384",
+   "score": 2,
+   "posted": "2014-04-28"
+  },
+  {
+   "nct": "NCT00859898",
+   "score": 2,
+   "posted": "2014-03-20"
+  },
+  {
+   "nct": "NCT01381900",
+   "score": 2,
+   "posted": "2014-01-09"
+  },
+  {
+   "nct": "NCT01392677",
+   "score": 2,
+   "posted": "2013-12-27"
+  },
+  {
+   "nct": "NCT01280695",
+   "score": 2,
+   "posted": "2013-12-20"
+  },
+  {
+   "nct": "NCT00799643",
+   "score": 2,
+   "posted": "2013-11-25"
+  },
+  {
+   "nct": "NCT01217892",
+   "score": 2,
+   "posted": "2013-11-01"
+  },
+  {
+   "nct": "NCT01087502",
+   "score": 2,
+   "posted": "2013-10-17"
+  },
+  {
+   "nct": "NCT00680745",
+   "score": 2,
+   "posted": "2013-10-14"
+  },
+  {
+   "nct": "NCT00984867",
+   "score": 2,
+   "posted": "2013-10-14"
+  },
+  {
+   "nct": "NCT00673231",
+   "score": 2,
+   "posted": "2013-08-23"
+  },
+  {
+   "nct": "NCT01294423",
+   "score": 2,
+   "posted": "2013-08-23"
+  },
+  {
+   "nct": "NCT01042977",
+   "score": 2,
+   "posted": "2013-08-23"
+  },
+  {
+   "nct": "NCT01031680",
+   "score": 2,
+   "posted": "2013-08-23"
+  },
+  {
+   "nct": "NCT01336738",
+   "score": 2,
+   "posted": "2013-08-06"
+  },
+  {
+   "nct": "NCT01106677",
+   "score": 2,
+   "posted": "2013-07-30"
+  },
+  {
+   "nct": "NCT00392678",
+   "score": 2,
+   "posted": "2013-07-26"
+  },
+  {
+   "nct": "NCT01214239",
+   "score": 2,
+   "posted": "2013-07-19"
+  },
+  {
+   "nct": "NCT01081834",
+   "score": 2,
+   "posted": "2013-06-03"
+  },
+  {
+   "nct": "NCT01215097",
+   "score": 2,
+   "posted": "2013-06-03"
+  },
+  {
+   "nct": "NCT01106651",
+   "score": 2,
+   "posted": "2013-05-29"
+  },
+  {
+   "nct": "NCT01106625",
+   "score": 2,
+   "posted": "2013-05-29"
+  },
+  {
+   "nct": "NCT01106690",
+   "score": 2,
+   "posted": "2013-05-21"
+  },
+  {
+   "nct": "NCT00642278",
+   "score": 2,
+   "posted": "2013-05-17"
+  },
+  {
+   "nct": "NCT01338870",
+   "score": 2,
+   "posted": "2013-04-23"
+  },
+  {
+   "nct": "NCT01103414",
+   "score": 2,
+   "posted": "2013-03-22"
+  },
+  {
+   "nct": "NCT00800683",
+   "score": 2,
+   "posted": "2012-02-01"
+  },
+  {
+   "nct": "NCT00377676",
+   "score": 2,
+   "posted": "2011-10-28"
+  },
+  {
+   "nct": "NCT00740051",
+   "score": 2,
+   "posted": "2011-10-26"
+  },
+  {
+   "nct": "NCT00819091",
+   "score": 2,
+   "posted": "2011-08-01"
+  },
+  {
+   "nct": "NCT00602472",
+   "score": 2,
+   "posted": "2011-06-15"
+  },
+  {
+   "nct": "NCT00601250",
+   "score": 2,
+   "posted": "2011-06-07"
+  },
+  {
+   "nct": "NCT00614939",
+   "score": 2,
+   "posted": "2010-07-07"
+  },
+  {
+   "nct": "NCT01733758",
+   "score": 0,
+   "posted": "2015-05-18"
+  },
+  {
+   "nct": "NCT01590771",
+   "score": 0,
+   "posted": "2015-05-04"
+  },
+  {
+   "nct": "NCT01652729",
+   "score": 0,
+   "posted": "2015-04-23"
+  },
+  {
+   "nct": "NCT00995930",
+   "score": 0,
+   "posted": "2015-03-06"
+  },
+  {
+   "nct": "NCT01811485",
+   "score": 0,
+   "posted": "2015-02-23"
+  },
+  {
+   "nct": "NCT01272232",
+   "score": 0,
+   "posted": "2015-02-09"
+  },
+  {
+   "nct": "NCT00734474",
+   "score": 0,
+   "posted": "2015-01-28"
+  },
+  {
+   "nct": "NCT01590797",
+   "score": 0,
+   "posted": "2015-01-27"
+  },
+  {
+   "nct": "NCT01064687",
+   "score": 0,
+   "posted": "2015-01-26"
+  },
+  {
+   "nct": "NCT00630825",
+   "score": 0,
+   "posted": "2014-12-10"
+  },
+  {
+   "nct": "NCT00791479",
+   "score": 0,
+   "posted": "2014-12-10"
+  },
+  {
+   "nct": "NCT00474630",
+   "score": 0,
+   "posted": "2014-11-21"
+  },
+  {
+   "nct": "NCT00955747",
+   "score": 0,
+   "posted": "2014-11-19"
+  },
+  {
+   "nct": "NCT01276106",
+   "score": 0,
+   "posted": "2014-11-18"
+  },
+  {
+   "nct": "NCT01376557",
+   "score": 0,
+   "posted": "2014-10-31"
+  },
+  {
+   "nct": "NCT01558271",
+   "score": 0,
+   "posted": "2014-10-30"
+  },
+  {
+   "nct": "NCT01617434",
+   "score": 0,
+   "posted": "2014-10-28"
+  },
+  {
+   "nct": "NCT01451398",
+   "score": 0,
+   "posted": "2014-10-17"
+  },
+  {
+   "nct": "NCT01011868",
+   "score": 0,
+   "posted": "2014-09-30"
+  },
+  {
+   "nct": "NCT01555164",
+   "score": 0,
+   "posted": "2014-09-23"
+  },
+  {
+   "nct": "NCT00971243",
+   "score": 0,
+   "posted": "2014-09-01"
+  },
+  {
+   "nct": "NCT00849056",
+   "score": 0,
+   "posted": "2014-07-01"
+  },
+  {
+   "nct": "NCT00839527",
+   "score": 0,
+   "posted": "2014-07-01"
+  },
+  {
+   "nct": "NCT01098461",
+   "score": 0,
+   "posted": "2014-07-01"
+  },
+  {
+   "nct": "NCT01306214",
+   "score": 0,
+   "posted": "2014-06-17"
+  },
+  {
+   "nct": "NCT00849017",
+   "score": 0,
+   "posted": "2014-06-05"
+  },
+  {
+   "nct": "NCT01413204",
+   "score": 0,
+   "posted": "2014-06-05"
+  },
+  {
+   "nct": "NCT01572740",
+   "score": 0,
+   "posted": "2014-05-23"
+  },
+  {
+   "nct": "NCT00838903",
+   "score": 0,
+   "posted": "2014-05-16"
+  },
+  {
+   "nct": "NCT00894322",
+   "score": 0,
+   "posted": "2014-05-14"
+  },
+  {
+   "nct": "NCT00974090",
+   "score": 0,
+   "posted": "2014-05-08"
+  },
+  {
+   "nct": "NCT00707954",
+   "score": 0,
+   "posted": "2014-04-28"
+  },
+  {
+   "nct": "NCT01462266",
+   "score": 0,
+   "posted": "2014-04-08"
+  },
+  {
+   "nct": "NCT01545388",
+   "score": 0,
+   "posted": "2014-03-26"
+  },
+  {
+   "nct": "NCT00998881",
+   "score": 0,
+   "posted": "2014-02-21"
+  },
+  {
+   "nct": "NCT01541735",
+   "score": 0,
+   "posted": "2014-02-21"
+  },
+  {
+   "nct": "NCT01076088",
+   "score": 0,
+   "posted": "2014-02-06"
+  },
+  {
+   "nct": "NCT00789737",
+   "score": 0,
+   "posted": "2014-01-22"
+  },
+  {
+   "nct": "NCT00806585",
+   "score": 0,
+   "posted": "2013-12-11"
+  },
+  {
+   "nct": "NCT01026194",
+   "score": 0,
+   "posted": "2013-10-28"
+  },
+  {
+   "nct": "NCT01163721",
+   "score": 0,
+   "posted": "2013-09-23"
+  },
+  {
+   "nct": "NCT00443755",
+   "score": 0,
+   "posted": "2013-06-06"
+  },
+  {
+   "nct": "NCT00628212",
+   "score": 0,
+   "posted": "2013-05-31"
+  },
+  {
+   "nct": "NCT00655863",
+   "score": 0,
+   "posted": "2013-05-27"
+  },
+  {
+   "nct": "NCT00328627",
+   "score": 0,
+   "posted": "2013-04-04"
+  },
+  {
+   "nct": "NCT01023581",
+   "score": 0,
+   "posted": "2013-03-26"
+  },
+  {
+   "nct": "NCT00996658",
+   "score": 0,
+   "posted": "2013-03-26"
+  },
+  {
+   "nct": "NCT01289119",
+   "score": 0,
+   "posted": "2013-03-22"
+  },
+  {
+   "nct": "NCT00701935",
+   "score": 0,
+   "posted": "2013-02-13"
+  },
+  {
+   "nct": "NCT01020123",
+   "score": 0,
+   "posted": "2012-11-26"
+  },
+  {
+   "nct": "NCT01194830",
+   "score": 0,
+   "posted": "2012-10-26"
+  },
+  {
+   "nct": "NCT00954447",
+   "score": 0,
+   "posted": "2012-09-27"
+  },
+  {
+   "nct": "NCT00486291",
+   "score": 0,
+   "posted": "2012-09-03"
+  },
+  {
+   "nct": "NCT00767000",
+   "score": 0,
+   "posted": "2012-09-03"
+  },
+  {
+   "nct": "NCT01152385",
+   "score": 0,
+   "posted": "2012-08-27"
+  },
+  {
+   "nct": "NCT00824616",
+   "score": 0,
+   "posted": "2012-08-21"
+  },
+  {
+   "nct": "NCT00795704",
+   "score": 0,
+   "posted": "2012-08-09"
+  },
+  {
+   "nct": "NCT01076075",
+   "score": 0,
+   "posted": "2012-08-07"
+  },
+  {
+   "nct": "NCT01128153",
+   "score": 0,
+   "posted": "2012-08-03"
+  },
+  {
+   "nct": "NCT01084005",
+   "score": 0,
+   "posted": "2012-07-18"
+  },
+  {
+   "nct": "NCT00661362",
+   "score": 0,
+   "posted": "2012-03-08"
+  },
+  {
+   "nct": "NCT00900146",
+   "score": 0,
+   "posted": "2012-02-20"
+  },
+  {
+   "nct": "NCT00605475",
+   "score": 0,
+   "posted": "2012-02-13"
+  },
+  {
+   "nct": "NCT00885352",
+   "score": 0,
+   "posted": "2012-02-01"
+  },
+  {
+   "nct": "NCT01229891",
+   "score": 0,
+   "posted": "2012-01-16"
+  },
+  {
+   "nct": "NCT00885378",
+   "score": 0,
+   "posted": "2011-12-16"
+  },
+  {
+   "nct": "NCT00757588",
+   "score": 0,
+   "posted": "2011-12-13"
+  },
+  {
+   "nct": "NCT00479466",
+   "score": 0,
+   "posted": "2011-11-11"
+  },
+  {
+   "nct": "NCT01012037",
+   "score": 0,
+   "posted": "2011-10-31"
+  },
+  {
+   "nct": "NCT01024244",
+   "score": 0,
+   "posted": "2011-10-26"
+  },
+  {
+   "nct": "NCT00286494",
+   "score": 0,
+   "posted": "2011-09-27"
+  },
+  {
+   "nct": "NCT00918879",
+   "score": 0,
+   "posted": "2011-09-26"
+  },
+  {
+   "nct": "NCT00698932",
+   "score": 0,
+   "posted": "2011-09-21"
+  },
+  {
+   "nct": "NCT00837577",
+   "score": 0,
+   "posted": "2011-09-13"
+  },
+  {
+   "nct": "NCT00813995",
+   "score": 0,
+   "posted": "2011-09-13"
+  },
+  {
+   "nct": "NCT00755846",
+   "score": 0,
+   "posted": "2011-08-29"
+  },
+  {
+   "nct": "NCT00286455",
+   "score": 0,
+   "posted": "2011-08-29"
+  },
+  {
+   "nct": "NCT00286468",
+   "score": 0,
+   "posted": "2011-08-25"
+  },
+  {
+   "nct": "NCT00286442",
+   "score": 0,
+   "posted": "2011-08-25"
+  },
+  {
+   "nct": "NCT00286429",
+   "score": 0,
+   "posted": "2011-08-12"
+  },
+  {
+   "nct": "NCT00497198",
+   "score": 0,
+   "posted": "2011-08-11"
+  },
+  {
+   "nct": "NCT00798161",
+   "score": 0,
+   "posted": "2011-08-04"
+  },
+  {
+   "nct": "NCT00654381",
+   "score": 0,
+   "posted": "2011-08-02"
+  },
+  {
+   "nct": "NCT01029704",
+   "score": 0,
+   "posted": "2011-07-20"
+  },
+  {
+   "nct": "NCT01263470",
+   "score": 0,
+   "posted": "2011-07-06"
+  },
+  {
+   "nct": "NCT00620282",
+   "score": 0,
+   "posted": "2011-06-15"
+  },
+  {
+   "nct": "NCT00804986",
+   "score": 0,
+   "posted": "2011-06-15"
+  },
+  {
+   "nct": "NCT00309608",
+   "score": 0,
+   "posted": "2011-06-15"
+  },
+  {
+   "nct": "NCT00328172",
+   "score": 0,
+   "posted": "2011-06-07"
+  },
+  {
+   "nct": "NCT00621140",
+   "score": 0,
+   "posted": "2011-06-07"
+  },
+  {
+   "nct": "NCT00641043",
+   "score": 0,
+   "posted": "2011-06-07"
+  },
+  {
+   "nct": "NCT00121641",
+   "score": 0,
+   "posted": "2011-05-11"
+  },
+  {
+   "nct": "NCT00121667",
+   "score": 0,
+   "posted": "2011-04-08"
+  },
+  {
+   "nct": "NCT00962065",
+   "score": 0,
+   "posted": "2011-03-03"
+  },
+  {
+   "nct": "NCT00765817",
+   "score": 0,
+   "posted": "2011-01-26"
+  },
+  {
+   "nct": "NCT00086515",
+   "score": 0,
+   "posted": "2010-12-17"
+  },
+  {
+   "nct": "NCT00106704",
+   "score": 0,
+   "posted": "2010-12-17"
+  },
+  {
+   "nct": "NCT00631007",
+   "score": 0,
+   "posted": "2010-09-13"
+  },
+  {
+   "nct": "NCT00603239",
+   "score": 0,
+   "posted": "2010-09-02"
+  },
+  {
+   "nct": "NCT00094757",
+   "score": 0,
+   "posted": "2010-07-21"
+  },
+  {
+   "nct": "NCT00570739",
+   "score": 0,
+   "posted": "2010-07-13"
+  },
+  {
+   "nct": "NCT00541775",
+   "score": 0,
+   "posted": "2010-06-17"
+  },
+  {
+   "nct": "NCT00087516",
+   "score": 0,
+   "posted": "2010-06-08"
+  },
+  {
+   "nct": "NCT00337610",
+   "score": 0,
+   "posted": "2010-05-27"
+  },
+  {
+   "nct": "NCT00086502",
+   "score": 0,
+   "posted": "2010-04-19"
+  },
+  {
+   "nct": "NCT00289848",
+   "score": 0,
+   "posted": "2010-04-02"
+  },
+  {
+   "nct": "NCT00395746",
+   "score": 0,
+   "posted": "2010-03-12"
+  },
+  {
+   "nct": "NCT00950599",
+   "score": 0,
+   "posted": "2010-02-23"
+  },
+  {
+   "nct": "NCT01028391",
+   "score": 0,
+   "posted": "2010-02-10"
+  },
+  {
+   "nct": "NCT00577824",
+   "score": 0,
+   "posted": "2009-12-31"
+  },
+  {
+   "nct": "NCT00147745",
+   "score": 0,
+   "posted": "2009-12-04"
+  },
+  {
+   "nct": "NCT00395343",
+   "score": 0,
+   "posted": "2009-10-23"
+  },
+  {
+   "nct": "NCT00313313",
+   "score": 0,
+   "posted": "2009-09-25"
+  },
+  {
+   "nct": "NCT00127192",
+   "score": 0,
+   "posted": "2009-09-25"
+  },
+  {
+   "nct": "NCT00327015",
+   "score": 0,
+   "posted": "2009-09-25"
+  },
+  {
+   "nct": "NCT00295633",
+   "score": 0,
+   "posted": "2009-09-25"
+  },
+  {
+   "nct": "NCT00316082",
+   "score": 0,
+   "posted": "2009-09-25"
+  },
+  {
+   "nct": "NCT00375492",
+   "score": 0,
+   "posted": "2009-09-04"
+  },
+  {
+   "nct": "NCT00350779",
+   "score": 0,
+   "posted": "2009-07-03"
+  },
+  {
+   "nct": "NCT00516074",
+   "score": 0,
+   "posted": "2009-06-12"
+  },
+  {
+   "nct": "NCT00103857",
+   "score": 0,
+   "posted": "2009-05-19"
+  },
+  {
+   "nct": "NCT00305604",
+   "score": 0,
+   "posted": "2009-05-01"
+  },
+  {
+   "nct": "NCT00372060",
+   "score": 0,
+   "posted": "2009-03-31"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+1 intake
+2 search
+  179 candidates from 24445 trials; screening top 40
+3 population shift (effect modifiers)
+4 screening
+  [screen_1] HTTP 503, waiting 10s
+  [screen_1] TimeoutError: retrying
+  [screen_1] HTTP 503, waiting 30s
+  [screen_1] TimeoutError: retrying
+  [screen_2] HTTP 503, waiting 10s
+  [screen_2] HTTP 503, waiting 20s
+  [screen_2] HTTP 503, waiting 30s
+  [screen_2] HTTP 503, waiting 40s
+  [screen_2] HTTP 503, waiting 50s
+  [screen_2] HTTP 503, waiting 60s
+  [screen_3] HTTP 503, waiting 10s
+  [screen_3] HTTP 503, waiting 20s
+  [screen_3] HTTP 429, waiting 23469s

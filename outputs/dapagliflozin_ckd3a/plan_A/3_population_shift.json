@@ -1,0 +1,33 @@
+{
+ "differences": [
+  {
+   "factor": "Renal function",
+   "phase2": "not restricted",
+   "phase3": "CKD 3A (eGFR 45-59 mL/min/1.73m2)",
+   "expected_effect_in_phase3": "smaller",
+   "strength": "strong",
+   "rationale": "SGLT2 inhibitors like dapagliflozin rely on glomerular filtration to excrete glucose, so impaired renal function (CKD 3A) substantially reduces their glycemic efficacy.",
+   "knowledge": true
+  },
+  {
+   "factor": "Ethnicity",
+   "phase2": "Japanese",
+   "phase3": "not restricted",
+   "expected_effect_in_phase3": "unclear",
+   "strength": "weak",
+   "rationale": "The Phase 2 study was restricted to Japanese participants whereas Phase 3 is not restricted, and potential ethnic differences in drug response or disease characteristics could modestly impact efficacy in an unclear direction.",
+   "knowledge": true
+  },
+  {
+   "factor": "Baseline glycemic control and background therapy",
+   "phase2": "strictly/relatively treatment naive with HbA1c >=7.0% and <=10%, or treated with one or two oral anti-hyperglycaemic agents at low dose with HbA1c <=8%",
+   "phase3": "HbA1c >=7.0% and <=11% on a stable anti-diabetic treatment regimen",
+   "expected_effect_in_phase3": "unclear",
+   "strength": "weak",
+   "rationale": "Phase 3 allows a higher upper HbA1c threshold (up to 11%) which may increase effect size, but participants have established background therapy rather than being predominantly treatment-naive, creating conflicting influences.",
+   "knowledge": true
+  }
+ ],
+ "overall_shift": "major",
+ "summary": "The transition from a Phase 2 trial in Japanese patients without organ function restrictions to a Phase 3 trial specifically enrolling patients with moderate renal impairment (CKD 3A) represents a major shift that is expected to markedly diminish the HbA1c-lowering efficacy of dapagliflozin due to its renal-dependent mechanism of action."
+}

@@ -1,0 +1,10 @@
+# secrets
+.env
+# large or regenerable data (rebuild with scripts/fetch_subset.py)
+data/raw/
+data/derived/
+data/derived_fetch.log
+data/cache/
+__pycache__/
+*.pyc
+.venv/

@@ -1,0 +1,38 @@
+{
+ "differences": [
+  {
+   "factor": "Renal function",
+   "phase2": "Unspecified / standard T2DM renal function",
+   "phase3": "CKD 3A (eGFR 45-59 mL/min/1.73m2)",
+   "expected_effect_in_phase3": "smaller",
+   "rationale": "Because SGLT2 inhibitors like dapagliflozin rely on renal glucose filtration, impaired renal function reduces the glycemic efficacy of the drug.",
+   "knowledge": true
+  },
+  {
+   "factor": "Background anti-diabetic therapy",
+   "phase2": "Strictly/relatively treatment naive or 1-2 low-dose OADs",
+   "phase3": "Stable anti-diabetic treatment regimen",
+   "expected_effect_in_phase3": "smaller",
+   "rationale": "Patients established on background anti-diabetic therapies generally demonstrate smaller incremental HbA1c reductions than treatment-naive subjects.",
+   "knowledge": true
+  },
+  {
+   "factor": "Ethnicity and geographic population",
+   "phase2": "Japanese subjects",
+   "phase3": "General population (unspecified ethnicity)",
+   "expected_effect_in_phase3": "unclear",
+   "rationale": "Glycemic response to SGLT2 inhibitors can vary across ethnic groups due to differences in BMI, dietary habits, and baseline insulin secretory capacity.",
+   "knowledge": true
+  },
+  {
+   "factor": "Baseline HbA1c upper inclusion limit",
+   "phase2": "HbA1c >=7.0% and <=10% (<=8% if treated with OADs)",
+   "phase3": "HbA1c >=7.0% and <=11%",
+   "expected_effect_in_phase3": "larger",
+   "rationale": "Higher baseline HbA1c levels provide a greater opportunity for absolute reduction in response to glucose-lowering therapy.",
+   "knowledge": true
+  }
+ ],
+ "overall_shift": "major",
+ "summary": "The planned Phase 3 trial population differs substantially from the Phase 2 population, most notably by targeting patients with moderate renal impairment (CKD 3A) and established background therapy, both of which are expected to attenuate the HbA1c-lowering efficacy of the SGLT2 inhibitor."
+}

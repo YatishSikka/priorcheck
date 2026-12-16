@@ -1,0 +1,8 @@
+{
+ "case_id": "dapagliflozin_ckd3a",
+ "evidence_cutoff": "2015-06-15",
+ "exclude_nct": ["NCT02413398", "NCT00972244"],
+ "phase2_nct": "NCT00972244",
+ "note": "Evidence cutoff = actual Phase 3 start date; only results posted before it may be used. The actual Phase 3 result below is NOT shown to the pipeline; it is used only for the backtest comparison.",
+ "actual_phase3": {"nct": "NCT02413398", "effect_hba1c_pct": -0.34, "se": 0.10, "n_analysed": [142, 134], "randomized": 321}
+}

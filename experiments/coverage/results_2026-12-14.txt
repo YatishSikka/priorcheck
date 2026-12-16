@@ -1,0 +1,90 @@
+Input universe: 10511 randomized Phase 3 started 2019-2024; 3192 pure Phase 3, drug/biologic, placebo arm, with MeSH condition terms (30%)
+Evidence pool: 21908 randomized Phase 2/3 trials with posted results and MeSH terms
+
+=== Coverage per input trial (prior trials with results posted before input start) ===
+L1 same disease (any design)                               n=200  median=    53  >=1:  96%  >=3:  91%  >=5:  89%  >=10:  82%
+L2 same disease + placebo arm                              n=200  median=    31  >=1:  94%  >=3:  89%  >=5:  86%  >=10:  74%
+
+Inputs whose primary endpoint matched a known endpoint family: 44/200 (22%)
+L3 same disease + placebo + same endpoint (classified only) n= 44  median=    26  >=1:  95%  >=3:  89%  >=5:  84%  >=10:  82%
+L3 restricted to Phase 2 trials (classified only)          n= 44  median=    12  >=1:  91%  >=3:  77%  >=5:  75%  >=10:  59%
+
+=== By therapeutic area: L2 (same disease + placebo) ===
+  other                                                    n= 72  median=    14  >=1:  92%  >=3:  85%  >=5:  78%  >=10:  57%
+  neuro/psych                                              n= 29  median=   103  >=1:  97%  >=3:  97%  >=5:  97%  >=10:  97%
+  infectious/vaccine                                       n= 27  median=    10  >=1:  78%  >=3:  70%  >=5:  67%  >=10:  52%
+  oncology                                                 n= 24  median=    30  >=1: 100%  >=3:  92%  >=5:  92%  >=10:  88%
+  immunology/derm                                          n= 21  median=    57  >=1: 100%  >=3: 100%  >=5:  95%  >=10:  95%
+  cardio/renal                                             n= 13  median=    64  >=1: 100%  >=3: 100%  >=5: 100%  >=10:  85%
+  diabetes/metabolic                                       n= 13  median=   177  >=1: 100%  >=3: 100%  >=5: 100%  >=10: 100%
+  respiratory                                              n=  1  median=    14  >=1: 100%  >=3: 100%  >=5: 100%  >=10: 100%
+
+=== By therapeutic area: L3 (classified endpoints only) ===
+  immunology/derm                                          n= 11  median=    21  >=1:  91%  >=3:  91%  >=5:  91%  >=10:  91%
+  oncology                                                 n= 10  median=    12  >=1:  90%  >=3:  80%  >=5:  70%  >=10:  60%
+  neuro/psych                                              n=  9  median=    57  >=1: 100%  >=3:  89%  >=5:  89%  >=10:  89%
+  diabetes/metabolic                                       n=  8  median=    48  >=1: 100%  >=3:  88%  >=5:  88%  >=10:  88%
+  other                                                    n=  5  median=    24  >=1: 100%  >=3: 100%  >=5:  80%  >=10:  80%
+  cardio/renal                                             n=  1  median=    11  >=1: 100%  >=3: 100%  >=5: 100%  >=10: 100%
+
+=== Spot check: 8 inputs with L3 matches ===
+
+NCT05761574 [neuro/psych] start 2023-05-22  MeSH=['Pain', 'Toothache']  fam=['pain']  L3=124
+   input outcome: Time-weighted Sum of Pain Intensity Difference From 0 to 12 Hours After Dosing (SPID 0-12)
+   match NCT00935311 ['PHASE2'] MeSH=['Pain']: Sum of Pain Intensity Difference (SPID) Using the Pain Intensity Visual Analog Scale (VAS)
+   match NCT02187159 ['PHASE3'] MeSH=['Pain', 'Fibromyalgia']: Change From Baseline to Week 13 in Average Daily Pain Score (ADPS) in Participants Receivi
+   match NCT01361607 ['PHASE3'] MeSH=['Pain', 'Cancer Pain']: Percent Improvement From Baseline In Mean NRS Average Pain At End Of Treatment
+
+NCT06058039 [neuro/psych] start 2023-12-21  MeSH=['Depressive Disorder, Major']  fam=['madrs_hamd']  L3=115
+   input outcome: Change from Baseline to Week 6 in the Montgomery-Asberg Depression Rating Scale (MADRS) total score
+   match NCT01436162 ['PHASE3'] MeSH=['Depressive Disorder, Major']: Mean Change From Baseline in Montgomery-Asberg Depression Rating Scale (MADRS) Total Score
+   match NCT00596817 ['PHASE3'] MeSH=['Depressive Disorder, Major']: Relapse Within First 24 Weeks of the Double-blind Period Based on a MADRS Total Score >=22
+   match NCT02943564 ['PHASE3'] MeSH=['Depressive Disorder, Major']: Change From Baseline in Montgomery-Asberg Depression Rating Scale (MADRS) Total Score at t
+
+NCT04380636 [oncology] start 2020-07-06  MeSH=['Lung Neoplasms', 'Carcinoma, Non-Small-Cell Lung', 'Parkinson Disease 4, Autosomal Dominant Lewy Body']  fam=['pfs']  L3=34
+   input outcome: Progression-Free Survival (PFS) According to Response Evaluation Criteria in Solid Tumors Version 1.1 (RECIST 
+   match NCT00693992 ['PHASE3'] MeSH=['Carcinoma, Non-Small-Cell Lung']: Progression Free Survival (PFS)
+   match NCT00854308 ['PHASE2'] MeSH=['Carcinoma, Non-Small-Cell Lung', 'Lung Neoplasms']: Progression-free Survival
+   match NCT02775435 ['PHASE3'] MeSH=['Carcinoma, Non-Small-Cell Lung', 'Parkinson Disease 4, Autosomal Dominant Lewy Body']: Progression-free Survival (PFS) as Assessed by Response Evaluation Criteria in Solid Tumor
+
+NCT05654870 [neuro/psych] start 2023-01-05  MeSH=['Schizophrenia']  fam=['panss']  L3=57
+   input outcome: Change in Positive and Negative Syndrome Scale (PANSS) Total Score From Baseline to Week 10
+   match NCT03055338 ['PHASE2'] MeSH=['Schizophrenia', 'Schizophrenia Spectrum and Other Psychotic Disorders', 'Mental Disorders']: Least Squares Mean (LSM) Change From Baseline in the Positive and Negative Syndrome Scale 
+   match NCT00369577 ['PHASE2'] MeSH=['Schizophrenia', 'Psychomotor Agitation']: PANSS-EC Change From Baseline
+   match NCT00590577 ['PHASE3'] MeSH=['Schizophrenia']: Change in Positive and Negative Syndrome Scale (PANSS) Total Score From Baseline to Week 1
+
+NCT06008249 [neuro/psych] start 2021-08-09  MeSH=['Amyotrophic Lateral Sclerosis']  fam=['os']  L3=2
+   input outcome: Overall survival, defined as time to death from any cause or respiratory insufficiency (DRI; defined as trache
+   match NCT01753076 ['PHASE2'] MeSH=['Amyotrophic Lateral Sclerosis']: Joint Rank Scores for Combined Analysis of Function (Amyotrophic Lateral Sclerosis Functio
+   match NCT00868166 ['PHASE3'] MeSH=['Amyotrophic Lateral Sclerosis']: Overall Survival Rate at 18 Months
+
+NCT04797247 [diabetes/metabolic] start 2021-04-22  MeSH=['Cardiovascular Diseases']  fam=['ldl']  L3=1
+   input outcome: LDL-C change compared to placebo
+   match NCT02524106 ['PHASE3'] MeSH=['Dyslipidemias', 'Cardiovascular Diseases']: Change of LDL-C From Baseline to Week 12
+
+NCT05219864 [immunology/derm] start 2023-01-31  MeSH=['Eczema', 'Dermatitis', 'Skin Diseases']  fam=['iga']  L3=21
+   input outcome: Proportion of participants achieving Investigator's Global Assessment-Chronic Hand Eczema Treatment Success (I
+   match NCT01636687 ['PHASE3'] MeSH=['Psoriasis', 'Skin Diseases', 'Recurrence']: Psoriasis Area and Severity Index (PASI) 75 Response and Investigators' Global Assessment 
+   match NCT03575871 ['PHASE3'] MeSH=['Dermatitis, Atopic', 'Eczema']: Percentage of Participants Achieving Investigator's Global Assessment (IGA) Response of Cl
+   match NCT02068352 ['PHASE2'] MeSH=['Dermatitis, Atopic', 'Eczema']: Percentage of Participants With Success in the Overall Investigator's Global Assessment of
+
+NCT05394519 [diabetes/metabolic] start 2023-02-01  MeSH=['Overweight', 'Obesity', 'Diabetes Mellitus, Type 2']  fam=['body_weight']  L3=51
+   input outcome: Relative change in body weight
+   match NCT01155180 ['PHASE2'] MeSH=['Obesity']: Percent Change From Baseline in Body Weight at 6 Months
+   match NCT00642993 ['PHASE2'] MeSH=['Obesity', 'Overweight', 'Body Weight']: Mean Change From Baseline in Body Weight at Week 12
+   match NCT00392925 ['PHASE2'] MeSH=['Overweight', 'Obesity']: Mean Absolute Change From Baseline to Week 16 in Body Weight - Evaluable Population
+
+=== Inputs with zero L2 matches (what is uncovered) ===
+  NCT04123405 [other] ['Rhinosinusitis']
+  NCT04325633 [infectious/vaccine] ['COVID-19']
+  NCT05398055 [other] ['Rocky Mountain Spotted Fever']
+  NCT04257656 [infectious/vaccine] ['COVID-19']
+  NCT04433013 [infectious/vaccine] ['COVID-19']
+  NCT04571879 [neuro/psych] ['Pain, Procedural']
+  NCT04341545 [other] ['Pregnancy, Tubal']
+  NCT04959591 [other] ['Scoliosis']
+  NCT04228783 [other] ['Hemorrhagic Fever, Ebola']
+  NCT05056558 [infectious/vaccine] ['COVID-19']
+  NCT04362124 [infectious/vaccine] ['COVID-19', 'Coronavirus Infections']
+  NCT04341441 [infectious/vaccine] ['COVID-19', 'Coronavirus Infections']
+  NCT05587322 [other] ['Non-Erosive Reflux Disease']

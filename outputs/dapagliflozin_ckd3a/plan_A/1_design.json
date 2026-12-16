@@ -1,0 +1,169 @@
+{
+ "indication": "Type 2 Diabetes Mellitus and Moderate Renal Impairment (CKD 3A) Who Have Inadequate Glycemic Control",
+ "population": {
+  "summary": "Female or male aged >=18 years and <75 years. History of T2DM for more than 12 months. Inadequate glycemic control, defined as HbA1c >=7.0% and <=11%. Stable anti-diabetic treatment regimen. Renal impairment: CKD 3A (eGFR 45-59 mL/min/1.73m2).",
+  "key_characteristics": [
+   {
+    "characteristic": "age",
+    "value": ">=18 years and <75 years"
+   },
+   {
+    "characteristic": "disease duration",
+    "value": "History of T2DM for more than 12 months"
+   },
+   {
+    "characteristic": "glycemic control / HbA1c",
+    "value": "HbA1c >=7.0% and <=11%"
+   },
+   {
+    "characteristic": "background treatment",
+    "value": "Stable anti-diabetic treatment regimen"
+   },
+   {
+    "characteristic": "renal function",
+    "value": "CKD 3A (eGFR 45-59 mL/min/1.73m2)"
+   }
+  ],
+  "key_exclusions": [
+   "ongoing treatment with any SGLT2-inhibitor, GLP-1 analogue, or rapid/short acting insulins at screening"
+  ]
+ },
+ "treatment": {
+  "drug": "dapagliflozin",
+  "drug_class": "SGLT2 inhibitor",
+  "dose": "10 mg",
+  "route": "orally"
+ },
+ "comparator": "matching placebo",
+ "randomization_ratio": "1:1",
+ "endpoint": {
+  "name": "change from baseline in HbA1c",
+  "type": "change from baseline",
+  "timepoint_weeks": 24,
+  "unit": "%",
+  "benefit_direction": "decrease",
+  "analysis_method": "mixed effects model with repeated measures (MMRM) in the full analysis set"
+ },
+ "alpha": 0.05,
+ "sidedness": "two-sided",
+ "target_power": 0.8,
+ "assumptions": {
+  "effect_magnitude": 0.3,
+  "sd": 0.9,
+  "loss_rate": 0.05,
+  "loss_definition": "fail to qualify for inclusion in the full analysis set due to missing baseline and/or all post-randomization values for this primary endpoint"
+ },
+ "planned_n_evaluable_per_arm": 143,
+ "planned_n_randomized_total": 302,
+ "phase2": {
+  "population_summary": "Japanese subjects with type 2 diabetes mellitus; strictly/relatively treatment naive with HbA1c >=7.0% and <=10%, or treated with one or two oral anti-hyperglycaemic agents at low dose with HbA1c <=8%.",
+  "key_characteristics": [
+   {
+    "characteristic": "ethnicity",
+    "value": "Japanese"
+   },
+   {
+    "characteristic": "condition",
+    "value": "type 2 diabetes mellitus"
+   },
+   {
+    "characteristic": "prior treatment and HbA1c",
+    "value": "strictly/relatively treatment naive with HbA1c >=7.0% and <=10%, or treated with one or two oral anti-hyperglycaemic agents at low dose with HbA1c <=8%"
+   },
+   {
+    "characteristic": "organ function",
+    "value": "not restricted"
+   }
+  ],
+  "timepoint_weeks": 12,
+  "dose": "10 mg",
+  "effect_magnitude": 0.79,
+  "se": 0.102,
+  "n_drug": 52,
+  "n_placebo": 52
+ },
+ "missing_or_unclear": [],
+ "notes": [
+  "Drug class SGLT2 inhibitor was supplied from general knowledge."
+ ],
+ "quotes": {
+  "indication": "Type 2 Diabetes Mellitus and Moderate Renal Impairment (CKD 3A) Who Have Inadequate Glycemic Control",
+  "population": {
+   "summary": "Female or male aged >=18 years and <75 years. History of T2DM for more than 12 months. Inadequate glycemic control, defined as HbA1c >=7.0% and <=11%. Stable anti-diabetic treatment regimen. Renal impairment: CKD 3A (eGFR 45-59 mL/min/1.73m2).",
+   "key_characteristics": [
+    {
+     "characteristic": "aged >=18 years and <75 years",
+     "value": "aged >=18 years and <75 years"
+    },
+    {
+     "characteristic": "History of T2DM for more than 12 months",
+     "value": "History of T2DM for more than 12 months"
+    },
+    {
+     "characteristic": "HbA1c >=7.0% and <=11%",
+     "value": "HbA1c >=7.0% and <=11%"
+    },
+    {
+     "characteristic": "Stable anti-diabetic treatment regimen",
+     "value": "Stable anti-diabetic treatment regimen"
+    },
+    {
+     "characteristic": "CKD 3A (eGFR 45-59 mL/min/1.73m2)",
+     "value": "CKD 3A (eGFR 45-59 mL/min/1.73m2)"
+    }
+   ],
+   "key_exclusions": [
+    "ongoing treatment with any SGLT2-inhibitor, GLP-1 analogue, or rapid/short acting insulins at screening"
+   ]
+  },
+  "treatment": {
+   "drug": "dapagliflozin",
+   "dose": "10 mg",
+   "route": "orally"
+  },
+  "comparator": "matching placebo",
+  "randomization_ratio": "1:1",
+  "endpoint": {
+   "name": "change from baseline in HbA1c",
+   "type": "change from baseline",
+   "timepoint_weeks": "Week 24",
+   "unit": "%",
+   "analysis_method": "mixed effects model with repeated measures (MMRM) in the full analysis set"
+  },
+  "alpha": "two-sided significance level =0.05",
+  "sidedness": "two-sided",
+  "target_power": "80% power",
+  "assumptions": {
+   "effect_magnitude": "0.3%",
+   "sd": "common standard deviation (SD) of 0.9%",
+   "loss_rate": "5%",
+   "loss_definition": "fail to qualify for inclusion in the full analysis set due to missing baseline and/or all post-randomization values for this primary endpoint"
+  },
+  "planned_n_evaluable_per_arm": "143 patients per treatment group with both baseline and at least one post-baseline HbA1c measurement",
+  "planned_n_randomized_total": "a total of 302 randomized patients (151 per treatment group) are needed for the study.",
+  "phase2": {
+   "population_summary": "Japanese subjects with type 2 diabetes mellitus; strictly/relatively treatment naive with HbA1c >=7.0% and <=10%, or treated with one or two oral anti-hyperglycaemic agents at low dose with HbA1c <=8%.",
+   "key_characteristics": [
+    {
+     "characteristic": "Japanese",
+     "value": "Japanese"
+    },
+    {
+     "characteristic": "type 2 diabetes mellitus",
+     "value": "type 2 diabetes mellitus"
+    },
+    {
+     "characteristic": "strictly/relatively treatment naive with HbA1c >=7.0% and <=10%, or treated with one or two oral anti-hyperglycaemic agents at low dose with HbA1c <=8%",
+     "value": "strictly/relatively treatment naive with HbA1c >=7.0% and <=10%, or treated with one or two oral anti-hyperglycaemic agents at low dose with HbA1c <=8%"
+    }
+   ],
+   "timepoint_weeks": "12 weeks",
+   "dose": "10 mg",
+   "effect_magnitude": "-0.79%",
+   "se": "standard error 0.102",
+   "n_drug": "52 dapagliflozin 10 mg",
+   "n_placebo": "52 placebo"
+  }
+ },
+ "_unverified_quotes": []
+}

@@ -1,0 +1,820 @@
+[
+ {
+  "nct": "NCT01193218",
+  "drug": "BI 10773",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": false
+  },
+  "reason": "SGLT2 inhibitor class matching planned drug, 12-week HbA1c endpoint, placebo-controlled with posted comparison. Excludes renal impairment (<60 eGFR) and differs in background therapy.",
+  "unit": "percentage of HbA1c",
+  "quote_verified": true,
+  "timepoint_weeks": 12,
+  "effect": 0.7,
+  "effect_se": 0.08,
+  "sd": 0.590592922409336,
+  "n": 218,
+  "comparison": "Empa 10mg (12 Week) vs Placebo (12 Week)",
+  "placebo_change": 0.3,
+  "dropout": 0.034734917733089565
+ },
+ {
+  "nct": "NCT01159600",
+  "drug": "BI 10773",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Same drug class (SGLT2 inhibitor), matching 24-week HbA1c primary endpoint, placebo-controlled with posted comparisons. Population fails renal function modifier as it does not specifically enroll CKD 3A patients.",
+  "unit": "percentage of HbA1c",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "effect": 0.57,
+  "effect_se": 0.07,
+  "sd": 0.7204936397399081,
+  "n": 424,
+  "comparison": "Met: Empa 10mg vs Met: Placebo",
+  "placebo_change": -0.13,
+  "dropout": 0.09263015551048004
+ },
+ {
+  "nct": "NCT01210001",
+  "drug": "BI 10773",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Same SGLT2 inhibitor drug class, 24-week HbA1c change endpoint, placebo-controlled with posted result. Fails renal function requirement (does not specifically target/enroll CKD 3A).",
+  "unit": "percentage of HbA1c",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "effect": 0.48,
+  "effect_se": 0.09,
+  "sd": 0.8174655956063228,
+  "n": 330,
+  "comparison": "Empa 10mg vs Placebo",
+  "placebo_change": -0.11,
+  "dropout": 0.08416833667334667
+ },
+ {
+  "nct": "NCT01177813",
+  "drug": "BI 10773",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": false
+  },
+  "reason": "Same SGLT2 inhibitor class with 24-week placebo-controlled HbA1c endpoint and posted results. Population excludes eGFR <50 and requires drug-na\u00efve status, failing renal function and background therapy modifiers.",
+  "unit": "percent of HbA1c",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "effect": 0.74,
+  "effect_se": 0.07,
+  "sd": 0.7440810689489028,
+  "n": 452,
+  "comparison": "Empagliflozin10 mg vs Placebo",
+  "placebo_change": 0.06,
+  "dropout": 0.10649087221095332
+ },
+ {
+  "nct": "NCT01164501",
+  "drug": "BI 10773",
+  "population_match": "same",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "SGLT2 inhibitor trial conducted in renal impairment population with stable background antidiabetic therapy and 24-week HbA1c primary endpoint. Fails upper HbA1c modifier (capped at 10.0%).",
+  "unit": "percentage of HbA1c",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "effect": 0.51,
+  "effect_se": 0.06,
+  "sd": 0.713718179378928,
+  "n": 566,
+  "comparison": "Empa 25mg vs Placebo",
+  "placebo_change": 0.05,
+  "dropout": 0.1282051282051282
+ },
+ {
+  "nct": "NCT01022112",
+  "drug": "TA-7284",
+  "population_match": "different",
+  "use_for": {
+   "effect": false,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": false
+  },
+  "reason": "Same disease and endpoint in a placebo-controlled trial, valid for variability and dropout. Cannot be used for effect evidence because no posted drug-vs-placebo comparisons are available. Excludes eGFR <60.",
+  "unit": "percent HbA1C",
+  "quote_verified": true,
+  "timepoint_weeks": 12,
+  "placebo_change": 0.11,
+  "dropout": 0.057441253263707526
+ },
+ {
+  "nct": "NCT01064414",
+  "drug": "canagliflozin",
+  "population_match": "same",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "SGLT2 inhibitor in moderate renal impairment with 26-week HbA1c endpoint and posted results. Valid for effect, variability, dropout, and placebo response. Population differs slightly on background therapy (includes patients not on AHA).",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 26,
+  "effect": 0.3,
+  "effect_se": 0.117,
+  "sd": 0.7738696235708664,
+  "n": 175,
+  "comparison": "Canagliflozin 100 mg vs Placebo",
+  "placebo_change": -0.03,
+  "dropout": 0.13011152416356875
+ },
+ {
+  "nct": "NCT01496430",
+  "drug": "azilsartan medoxomil",
+  "population_match": "different",
+  "use_for": {
+   "effect": false,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Different drug class (angiotensin receptor blocker vs SGLT2 inhibitor) and no posted comparisons available, so cannot be used for effect. Valid for variability, dropout, and placebo response due to T2DM, 24-week HbA1c endpoint, and stable metformin background therapy.",
+  "unit": "percentage glycosylated hemoglobin",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "placebo_change": 0.12,
+  "dropout": 0.19999999999999996
+ },
+ {
+  "nct": "NCT01149421",
+  "drug": "LY2189265",
+  "population_match": "different",
+  "use_for": {
+   "effect": false,
+   "variability": false,
+   "dropout": false,
+   "placebo_response": false
+  },
+  "reason": "LY2189265 is a GLP-1 receptor agonist, not an SGLT2 inhibitor. No posted comparison results are available for the HbA1c outcome, and renal function criteria for CKD 3A were not met.",
+  "unit": "percentage of HbA1c",
+  "quote_verified": true,
+  "timepoint_weeks": 26,
+  "placebo_change": -0.06,
+  "dropout": 0.16556291390728473
+ },
+ {
+  "nct": "NCT01620489",
+  "drug": "Liraglutide",
+  "population_match": "same",
+  "use_for": {
+   "effect": false,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Liraglutide is a GLP-1 receptor agonist, so it cannot be used for effect evidence of an SGLT2 inhibitor. However, it matches all population effect modifiers including moderate renal impairment (eGFR 30-59 mL/min/1.73m2) and provides valid evidence for variability, dropout, and placebo response.",
+  "unit": "percentage (%)",
+  "quote_verified": true,
+  "timepoint_weeks": 26,
+  "sd": 0.9716575099147414,
+  "n": 263,
+  "placebo_change": -0.38,
+  "dropout": 0.24731182795698925
+ },
+ {
+  "nct": "NCT01472185",
+  "drug": "Ranolazine",
+  "population_match": "different",
+  "use_for": {
+   "effect": false,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": false
+  },
+  "reason": "Ranolazine is not an SGLT2 inhibitor, and patients were treatment-na\u00efve rather than on stable anti-diabetic background therapy. Valid only for endpoint variability and dropout rate estimation in T2DM.",
+  "unit": "percent of HbA1c in blood",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "sd": 1.0126926026241834,
+  "n": 394,
+  "placebo_change": 7.7,
+  "dropout": 0.14623655913978495
+ },
+ {
+  "nct": "NCT01494987",
+  "drug": "Ranolazine",
+  "population_match": "different",
+  "use_for": {
+   "effect": false,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Ranolazine is not an SGLT2 inhibitor. However, as a placebo-controlled trial in T2DM patients on stable background therapy with a 24-week HbA1c endpoint, it provides valid evidence for variability, dropout, and placebo response.",
+  "unit": "percent of HbA1c in blood",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "sd": 0.9594070081929073,
+  "n": 372,
+  "placebo_change": 8.08,
+  "dropout": 0.12993039443155452
+ },
+ {
+  "nct": "NCT01340664",
+  "drug": "Canagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Canagliflozin is in the same drug class (SGLT2 inhibitor). Index 0 (Canagliflozin 50 mg bid, equivalent to 100 mg total daily dose) is the closest standard dose matching dapagliflozin 10 mg. Fails the renal function modifier (CKD 3A).",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 18,
+  "effect": 0.44,
+  "effect_se": 0.098,
+  "sd": 0.661006225968584,
+  "n": 182,
+  "comparison": "Canagliflozin 50 mg Bid vs Placebo",
+  "placebo_change": -0.01,
+  "dropout": 0.10035842293906805
+ },
+ {
+  "nct": "NCT01191320",
+  "drug": "Androxal",
+  "population_match": "different",
+  "use_for": {
+   "effect": false,
+   "variability": false,
+   "dropout": false,
+   "placebo_response": false
+  },
+  "reason": "Androxal is not an SGLT2 inhibitor, no comparison results were posted, and the endpoint unit is Ratio rather than change in HbA1c percentage.",
+  "unit": "Ratio",
+  "quote_verified": true,
+  "timepoint_weeks": 12,
+  "placebo_change": 0.0,
+  "dropout": 0.16806722689075626
+ },
+ {
+  "nct": "NCT00995345",
+  "drug": "KRP-104",
+  "population_match": "different",
+  "use_for": {
+   "effect": false,
+   "variability": false,
+   "dropout": false,
+   "placebo_response": false
+  },
+  "reason": "KRP-104 is not an SGLT2 inhibitor, and no drug-vs-placebo comparisons were posted for the primary HbA1c endpoint.",
+  "unit": "% HbA1c",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "placebo_change": -0.09,
+  "dropout": 0.08684863523573205
+ },
+ {
+  "nct": "NCT01370005",
+  "drug": "BI 10773",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "BI 10773 (Empagliflozin) is an SGLT2 inhibitor. Comparison index 0 (10 mg daily) matches the planned 10 mg dose. Valid for effect, variability, dropout, and placebo response at 12 weeks, although renal function and background therapy modifiers do not fully match.",
+  "unit": "percentage of HbA1c",
+  "quote_verified": true,
+  "timepoint_weeks": 12,
+  "effect": 0.62,
+  "effect_se": 0.05,
+  "sd": 0.5846763507279463,
+  "n": 547,
+  "comparison": "Empa 10mg vs Placebo",
+  "placebo_change": 0.03,
+  "dropout": 0.046060606060606024
+ },
+ {
+  "nct": "NCT00885118",
+  "drug": "BI 10773",
+  "population_match": "different",
+  "use_for": {
+   "effect": false,
+   "variability": false,
+   "dropout": false,
+   "placebo_response": false
+  },
+  "reason": "Timeframe of 28 days (4 weeks) is outside the eligible range of 12-52 weeks; population is restricted to Japanese patients and excludes renal insufficiency.",
+  "unit": "percentage of HbA1c",
+  "quote_verified": true,
+  "timepoint_weeks": 4,
+  "sd": 0.4057914078275521,
+  "n": 39,
+  "placebo_change": -0.42,
+  "dropout": 0.030000000000000027
+ },
+ {
+  "nct": "NCT01195662",
+  "drug": "dapagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Valid placebo-controlled trial evaluating dapagliflozin 10 mg at 12 weeks for change in HbA1c; fails renal function modifier as it does not target CKD 3A.",
+  "unit": "Percent of Hemoglobin",
+  "quote_verified": true,
+  "timepoint_weeks": 12,
+  "effect": 0.61,
+  "effect_se": 0.0773,
+  "sd": 0.8042007797109871,
+  "n": 433,
+  "comparison": "Dapagliflozin 10 mg vs Placebo Matching Dapagliflozin",
+  "placebo_change": -0.06,
+  "dropout": 0.08591065292096223
+ },
+ {
+  "nct": "NCT00528372",
+  "drug": "dapagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": false
+  },
+  "reason": "Valid placebo-controlled trial evaluating dapagliflozin 10 mg AM at 24 weeks; placebo response not usable due to drug-naive background therapy.",
+  "unit": "Percent",
+  "quote_verified": false,
+  "timepoint_weeks": 24,
+  "effect": 0.66,
+  "effect_se": 0.1518,
+  "sd": 0.8872263151567188,
+  "n": 137,
+  "comparison": "Group 1: Dapagliflozin, 10 mg AM vs Group 1: Dapagliflozin Placebo AM & PM",
+  "placebo_change": -0.23,
+  "dropout": 0.15053763440860213
+ },
+ {
+  "nct": "NCT00736879",
+  "drug": "dapagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": false
+  },
+  "reason": "Valid placebo-controlled trial evaluating dapagliflozin (closest available dose 5 mg) at 24 weeks; placebo response not usable due to monotherapy background.",
+  "unit": "Percent Hemoglobin",
+  "quote_verified": false,
+  "timepoint_weeks": 24,
+  "effect": 0.84,
+  "effect_se": 0.171,
+  "sd": 0.9896238091224815,
+  "n": 134,
+  "comparison": "Dapagliflozin 5 mg vs Placebo",
+  "placebo_change": 0.02,
+  "dropout": 0.06737588652482274
+ },
+ {
+  "nct": "NCT00528879",
+  "drug": "dapagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Valid placebo-controlled trial evaluating dapagliflozin 10 mg + metformin at 24 weeks; fails renal function modifier as CKD 3A is not targeted.",
+  "unit": "Percent",
+  "quote_verified": false,
+  "timepoint_weeks": 24,
+  "effect": 0.54,
+  "effect_se": 0.1021,
+  "sd": 0.8325767685257148,
+  "n": 266,
+  "comparison": "Dapagliflozin, 10 mg + Metformin vs Placebo + Metformin",
+  "placebo_change": -0.3,
+  "dropout": 0.1282051282051282
+ },
+ {
+  "nct": "NCT01137474",
+  "drug": "dapagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Valid placebo-controlled trial evaluating dapagliflozin 10 mg at 12 weeks; excludes eGFR <60 mL/min, so fails renal function modifier.",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 12,
+  "effect": 0.46,
+  "effect_se": 0.0673,
+  "sd": 0.7941672365472067,
+  "n": 557,
+  "comparison": "Dapagliflozin 10 mg vs Placebo",
+  "placebo_change": -0.1,
+  "dropout": 0.06779661016949157
+ },
+ {
+  "nct": "NCT00859898",
+  "drug": "dapagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": false,
+   "variability": false,
+   "dropout": false,
+   "placebo_response": false
+  },
+  "reason": "No drug-vs-placebo comparisons are posted for the outcome.",
+  "unit": "Percent of hemoglobin",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "dropout": 0.13479623824451414
+ },
+ {
+  "nct": "NCT01381900",
+  "drug": "canagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Valid placebo-controlled trial evaluating another SGLT2 inhibitor (canagliflozin 100 mg) at 18 weeks; fails renal function modifier.",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 18,
+  "effect": 0.51,
+  "effect_se": 0.071,
+  "sd": 0.7522147225786946,
+  "n": 449,
+  "comparison": "Canagliflozin 100 mg vs Placebo",
+  "placebo_change": -0.47,
+  "dropout": 0.044378698224852076
+ },
+ {
+  "nct": "NCT01392677",
+  "drug": "dapagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Same drug (dapagliflozin 10 mg) and endpoint at 24 weeks; excludes renal impairment so population match is different.",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "effect": 0.69,
+  "effect_se": 0.1022,
+  "sd": 0.7510135551373224,
+  "n": 216,
+  "comparison": "Dapagliflozin 10mg Plus Metformin Plus Sulfonylurea vs Placebo Plus Metformin Plus Sulfonylurea",
+  "placebo_change": -0.17,
+  "dropout": 0.07339449541284404
+ },
+ {
+  "nct": "NCT00799643",
+  "drug": "salsalate",
+  "population_match": "different",
+  "use_for": {
+   "effect": false,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Not an SGLT2 inhibitor drug class and no posted comparison index available for effect; valid for variability, dropout, and placebo response in T2DM.",
+  "unit": "HbA1c units are %",
+  "quote_verified": true,
+  "timepoint_weeks": 48,
+  "placebo_change": -0.04,
+  "dropout": 0.18181818181818177
+ },
+ {
+  "nct": "NCT01217892",
+  "drug": "dapagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Same drug class (dapagliflozin 5 mg BID equivalent to 10 mg total daily dose) with matching endpoint at 16 weeks; fails renal function and baseline HbA1c upper limit modifiers.",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 16,
+  "effect": 0.35,
+  "effect_se": 0.0843,
+  "sd": 0.5915348400602252,
+  "n": 197,
+  "comparison": "Dapagliflozin 5mg BID Plus Metformin vs Placebo Plus Metformin",
+  "placebo_change": -0.3,
+  "dropout": 0.07499999999999996
+ },
+ {
+  "nct": "NCT01087502",
+  "drug": "linagliptin",
+  "population_match": "same",
+  "use_for": {
+   "effect": false,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Different drug class (DPP-4 inhibitor linagliptin), but valid for variability, dropout, and placebo response in T2DM with renal impairment at 12 weeks.",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 12,
+  "sd": 0.6865851306508912,
+  "n": 233,
+  "placebo_change": -0.11,
+  "dropout": 0.0705394190871369
+ },
+ {
+  "nct": "NCT00680745",
+  "drug": "dapagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Matches dapagliflozin 10 mg at 24 weeks; excludes renal dysfunction so population match is different.",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "effect": 0.68,
+  "effect_se": 0.0873,
+  "sd": 0.7469543861232797,
+  "n": 293,
+  "comparison": "Dapagliflozin 10mg + Glimepiride vs Placebo + Glimepiride",
+  "placebo_change": -0.13,
+  "dropout": 0.08389261744966447
+ },
+ {
+  "nct": "NCT00984867",
+  "drug": "dapagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Matches dapagliflozin 10 mg at 24 weeks; does not specifically enroll CKD 3A renal function.",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "effect": 0.48,
+  "effect_se": 0.072,
+  "sd": 0.7602736349499435,
+  "n": 446,
+  "comparison": "Dapagliflozin vs Placebo",
+  "placebo_change": 0.04,
+  "dropout": 0.08869179600886923
+ },
+ {
+  "nct": "NCT00673231",
+  "drug": "dapagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Matches dapagliflozin 10 mg at 24 weeks; excludes moderate/severe renal failure.",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "effect": 0.6,
+  "effect_se": 0.0733,
+  "sd": 0.714400443213159,
+  "n": 380,
+  "comparison": "Dapagliflozin 10mg vs Placebo",
+  "placebo_change": -0.3,
+  "dropout": 0.11771995043370509
+ },
+ {
+  "nct": "NCT01294423",
+  "drug": "dapagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Matches dapagliflozin 10 mg at 24 weeks; restricted to Japanese population and fails multiple effect modifiers.",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "effect": 0.39,
+  "effect_se": 0.0851,
+  "sd": 0.5596485210984034,
+  "n": 173,
+  "comparison": "Dapagliflozin 10 mg vs Placebo",
+  "placebo_change": -0.06,
+  "dropout": 0.08429118773946365
+ },
+ {
+  "nct": "NCT01042977",
+  "drug": "dapagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Same drug (dapagliflozin 10 mg) and same endpoint (HbA1c change from baseline at 24 weeks) in a placebo-controlled trial. Fails renal function modifier as CKD 3A is not specified.",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "effect": 0.4,
+  "effect_se": 0.0489,
+  "sd": 0.7516100512518823,
+  "n": 945,
+  "comparison": "Dapagliflozin vs Placebo",
+  "placebo_change": 0.07,
+  "dropout": 0.09948186528497405
+ },
+ {
+  "nct": "NCT01031680",
+  "drug": "Dapagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Same drug (dapagliflozin 10 mg) and endpoint at 24 weeks. Does not specifically select CKD 3A renal impairment population.",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "effect": 0.46,
+  "effect_se": 0.0473,
+  "sd": 0.7091017755254831,
+  "n": 899,
+  "comparison": "Experimental vs Placebo Comparator",
+  "placebo_change": 0.08,
+  "dropout": 0.12472885032537961
+ },
+ {
+  "nct": "NCT01106677",
+  "drug": "canagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Same drug class (SGLT2 inhibitor) and matching 26-week HbA1c endpoint against placebo. Index 0 (100 mg) is the closest dose. Does not target CKD 3A population.",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 26,
+  "effect": 0.62,
+  "effect_se": 0.071,
+  "sd": 0.7809940892217222,
+  "n": 546,
+  "comparison": "Canagliflozin 100 mg vs Placebo/Sitagliptin",
+  "placebo_change": -0.17,
+  "dropout": 0.12850467289719625
+ },
+ {
+  "nct": "NCT00392678",
+  "drug": "Salsalate",
+  "population_match": "different",
+  "use_for": {
+   "effect": false,
+   "variability": false,
+   "dropout": false,
+   "placebo_response": false
+  },
+  "reason": "Different drug class (salsalate). No posted drug-vs-placebo comparisons available for endpoint extraction.",
+  "unit": "% (units of HbA1c)",
+  "quote_verified": true,
+  "timepoint_weeks": 14,
+  "placebo_change": -0.01,
+  "dropout": 0.03703703703703709
+ },
+ {
+  "nct": "NCT01214239",
+  "drug": "Linagliptin",
+  "population_match": "different",
+  "use_for": {
+   "effect": false,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Different drug class (DPP-4 inhibitor), so cannot be used for effect evidence. Valid for variability, dropout, and placebo response in T2DM.",
+  "unit": "% of HbA1c",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "sd": 0.8767699340427793,
+  "n": 290,
+  "placebo_change": -0.18,
+  "dropout": 0.10033444816053516
+ },
+ {
+  "nct": "NCT01081834",
+  "drug": "canagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": false
+  },
+  "reason": "Same drug class (SGLT2 inhibitor) and placebo-controlled HbA1c endpoint at 26 weeks. Unsuitable for placebo response due to monotherapy/diet & exercise background rather than background antidiabetic treatment regimen.",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 26,
+  "effect": 0.91,
+  "effect_se": 0.091,
+  "sd": 0.8869460005517454,
+  "n": 380,
+  "comparison": "Canagliflozin 100 mg vs Placebo",
+  "placebo_change": 0.14,
+  "dropout": 0.13037037037037036
+ },
+ {
+  "nct": "NCT01215097",
+  "drug": "Linagliptin",
+  "population_match": "different",
+  "use_for": {
+   "effect": false,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Different drug class (DPP-4 inhibitor). Valid for variability, dropout, and placebo response evidence in T2DM.",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 24,
+  "sd": 0.7291481330977951,
+  "n": 300,
+  "placebo_change": -0.14,
+  "dropout": 0.08524590163934431
+ },
+ {
+  "nct": "NCT01106651",
+  "drug": "canagliflozin",
+  "population_match": "different",
+  "use_for": {
+   "effect": true,
+   "variability": true,
+   "dropout": true,
+   "placebo_response": true
+  },
+  "reason": "Same drug class (SGLT2 inhibitor), 26-week HbA1c change endpoint vs placebo. Index 0 (100 mg) selected as closest dose match. Fails renal function modifier.",
+  "unit": "Percent",
+  "quote_verified": true,
+  "timepoint_weeks": 26,
+  "effect": 0.57,
+  "effect_se": 0.069,
+  "sd": 0.7486547425662107,
+  "n": 471,
+  "comparison": "Canagliflozin 100 mg vs Placebo",
+  "placebo_change": -0.03,
+  "dropout": 0.2717086834733894
+ }
+]

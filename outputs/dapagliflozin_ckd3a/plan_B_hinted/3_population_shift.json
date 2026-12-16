@@ -1,0 +1,42 @@
+{
+ "differences": [
+  {
+   "factor": "Renal function",
+   "phase2": "Unspecified / standard T2DM population",
+   "phase3": "Renal impairment: CKD 3A (eGFR 45-59 mL/min/1.73m2)",
+   "expected_effect_in_phase3": "smaller",
+   "strength": "strong",
+   "rationale": "SGLT2 inhibitors lower blood glucose via renal glucose excretion, so impaired renal function (CKD 3A) substantially reduces their glycemic efficacy.",
+   "knowledge": true
+  },
+  {
+   "factor": "Background anti-diabetic therapy",
+   "phase2": "Strictly/relatively treatment naive or treated with 1-2 oral anti-hyperglycaemic agents at low dose",
+   "phase3": "Stable anti-diabetic treatment regimen",
+   "expected_effect_in_phase3": "smaller",
+   "strength": "weak",
+   "rationale": "Treatment-naive patients generally experience greater HbA1c reductions than patients already established on stable background anti-diabetic therapy.",
+   "knowledge": true
+  },
+  {
+   "factor": "Baseline HbA1c inclusion criteria",
+   "phase2": "HbA1c >=7.0% and <=10% (naive) or <=8% (on 1-2 low-dose OADs)",
+   "phase3": "HbA1c >=7.0% and <=11%",
+   "expected_effect_in_phase3": "larger",
+   "strength": "weak",
+   "rationale": "A higher upper threshold for baseline HbA1c allows enrollment of patients with higher baseline glucose levels, which typically leads to larger absolute reductions in HbA1c.",
+   "knowledge": true
+  },
+  {
+   "factor": "Ethnicity / Study Population",
+   "phase2": "Japanese subjects",
+   "phase3": "General population (Female or male aged >=18 and <75 years)",
+   "expected_effect_in_phase3": "unclear",
+   "strength": "weak",
+   "rationale": "Differences in body mass index and ethnic background between Japanese and broader global populations may alter treatment responsiveness, but the net direction on treatment effect size is unclear.",
+   "knowledge": true
+  }
+ ],
+ "overall_shift": "major",
+ "summary": "The planned Phase 3 trial shifts to a population with moderate renal impairment (CKD 3A), which is expected to substantially reduce the glycemic efficacy of the SGLT2 inhibitor dapagliflozin compared to the Phase 2 population."
+}

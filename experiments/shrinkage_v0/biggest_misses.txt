@@ -1,0 +1,167 @@
+
+=== [ldl] miss=3.76  P2 d=3.06  adjusted=3.00  P3 d=-0.77  dose_matched=True
+  P2 NCT01375777: Monoclonal Antibody Against PCSK9 to Reduce Elevated Low-density Lipoprotein Cholesterol (LDL-C) in Adults Cur
+     conditions: ['Hyperlipidemia']
+     outcome: Percent Change From Baseline in Low-Density Lipoprotein Cholesterol (LDL-C) at Week 12 | Baseline and Week 12 | param LEAST_SQUARES_MEAN unit percent change
+     group values: [('Placebo Q2W', '-3.71'), ('Placebo Q4W', '4.54'), ('Ezetimibe', '-14.26'), ('Evolocumab 70 mg Q2W', '-40.98'), ('Evolocumab 105 mg Q2W', '-43.87'), ('Evolocumab 140 mg Q2W', '-50.93')]
+     cmp: Evolocumab 140 mg Q2W vs Placebo Q2W est=-47.23 se=3.7 n=45/45 d=-2.69
+     cmp: Evolocumab 105 mg Q2W vs Placebo Q2W est=-40.17 se=3.66 n=46/45 d=-2.30
+     cmp: Evolocumab 70 mg Q2W vs Placebo Q2W est=-32.27 se=3.68 n=45/45 d=-1.85
+     cmp: Evolocumab 420 mg Q4W vs Placebo Q4W est=-52.53 se=3.62 n=45/45 d=-3.06
+     eligibility: Inclusion Criteria:  * Male or female ≥ 18 to ≤ 75 years of age * Low density lipoprotein cholesterol (LDL-C) ≥ 100 mg/dL and \< 190 mg/dL * Framingham risk score of 10% or less * Fasting triglycerides \< 400 mg/dL  Exclusion Criteria:  * History of coronary heart disease * New York Heart Association (NYHA) II - IV heart failure * Uncontrolled card
+  P3 NCT02189837: Effects on Lipoprotein Metabolism From PCSK9 Inhibition Utilizing a Monoclonal Antibody
+     conditions: ['Primary Hyperlipidemia and Mixed Dyslipidemia']
+     outcome: Percent Change From Baseline in Low-density Lipoprotein (LDL) Apolipoprotein B-100 Fractional Catabolic Rate (FCR) | Baseline (5 days prior to Day 1) and Day 50; plasm | param LEAST_SQUARES_MEAN unit percent change
+     group values: [('Placebo', '-5.07'), ('Atorvastatin', '74.13'), ('Evolocumab', '83.70'), ('Evolocumab and Atorvastatin', '310.48')]
+     cmp: Evolocumab vs Placebo est=88.76 se=36.7 n=20/20 d=0.77
+     eligibility: Inclusion Criteria:  * Fasting LDL-C at screening ≥ 100 mg/dL and ≤ 190 mg/dL * Fasting triglycerides ≤ 150 mg/dL * Body mass index (BMI) between 18.0 and 32.0 kg/m\^2 * Framingham cardiac risk score 10% or less  Exclusion Criteria:  * Treatment with a lipid-regulating drug or over the counter supplement in the last 3 months prior to screening * Hi
+
+=== [ldl] miss=3.50  P2 d=2.77  adjusted=2.73  P3 d=-0.77  dose_matched=True
+  P2 NCT01380730: LAPLACE-TIMI 57: Low-density Lipoprotein Cholesterol (LDL-C) Assessment With PCSK9 monoclonaL Antibody Inhibit
+     conditions: ['Hyperlipidemia']
+     outcome: Percent Change From Baseline in Low-Density Lipoprotein Cholesterol (LDL-C) at Week 12 | Baseline and Week 12 | param LEAST_SQUARES_MEAN unit percent change
+     group values: [('Placebo Q2W', '2.76'), ('Placebo Q4W', '-0.98'), ('Evolocumab 70 mg Q2W', '-39.06'), ('Evolocumab 105 mg Q2W', '-57.48'), ('Evolocumab 140 mg Q2W', '-63.34'), ('Evolocumab 280 mg Q4W', '-42.82')]
+     cmp: Evolocumab 140 mg Q2W vs Placebo Q2W est=-66.1 se=2.73 n=78/78 d=-3.88
+     cmp: Evolocumab 105 mg Q2W vs Placebo Q2W est=-60.24 se=2.73 n=79/78 d=-3.52
+     cmp: Evolocumab 70 mg Q2W vs Placebo Q2W est=-41.82 se=2.73 n=79/78 d=-2.45
+     cmp: Evolocumab 420 mg Q4W vs Placebo Q4W est=-50.33 se=2.9 n=80/77 d=-2.77
+     eligibility: Inclusion Criteria:  * Male or female ≥ 18 to ≤ 80 years of age * On an approved statin, with or without ezetimibe, with stable dose(s) for at least 4 weeks * Fasting LDL-C ≥ 85 mg/dL * Fasting triglycerides ≤ 400 mg/dL  Exclusion Criteria:  * Myocardial infarction, unstable angina, percutaneous coronary intervention (PCI), coronary artery bypass g
+  P3 NCT02189837: Effects on Lipoprotein Metabolism From PCSK9 Inhibition Utilizing a Monoclonal Antibody
+     conditions: ['Primary Hyperlipidemia and Mixed Dyslipidemia']
+     outcome: Percent Change From Baseline in Low-density Lipoprotein (LDL) Apolipoprotein B-100 Fractional Catabolic Rate (FCR) | Baseline (5 days prior to Day 1) and Day 50; plasm | param LEAST_SQUARES_MEAN unit percent change
+     group values: [('Placebo', '-5.07'), ('Atorvastatin', '74.13'), ('Evolocumab', '83.70'), ('Evolocumab and Atorvastatin', '310.48')]
+     cmp: Evolocumab vs Placebo est=88.76 se=36.7 n=20/20 d=0.77
+     eligibility: Inclusion Criteria:  * Fasting LDL-C at screening ≥ 100 mg/dL and ≤ 190 mg/dL * Fasting triglycerides ≤ 150 mg/dL * Body mass index (BMI) between 18.0 and 32.0 kg/m\^2 * Framingham cardiac risk score 10% or less  Exclusion Criteria:  * Treatment with a lipid-regulating drug or over the counter supplement in the last 3 months prior to screening * Hi
+
+=== [ldl] miss=2.14  P2 d=3.96  adjusted=3.90  P3 d=1.77  dose_matched=True
+  P2 NCT01652703: A Study to Evaluate Tolerability and Efficacy of Evolocumab (AMG 145) in Japanese Subjects
+     conditions: ['Hypercholesterolemia and High Risk for Cardiovascular Events']
+     outcome: Percent Change From Baseline in Low-Density Lipoprotein Cholesterol (LDL-C) at Week 12 | Baseline and Week 12 | param LEAST_SQUARES_MEAN unit percent change
+     group values: [('Placebo Q2W', '-2.71'), ('Placebo Q4W', '0.05'), ('Evolocumab 70 mg Q2W', '-55.56'), ('Evolocumab 140 mg Q2W', '-71.32'), ('Evolocumab 280 mg Q4W', '-58.10'), ('Evolocumab 420 mg Q4W', '-63.89')]
+     cmp: Evolocumab 140 mg Q2W vs Placebo Q2W est=-68.61 se=2.99 n=52/52 d=-4.50
+     cmp: Evolocumab 70 mg Q2W vs Placebo Q2W est=-52.85 se=3.03 n=49/52 d=-3.47
+     cmp: Evolocumab 420 mg Q4W vs Placebo Q4W est=-63.94 se=3.18 n=53/50 d=-3.96
+     cmp: Evolocumab 280 mg Q4W vs Placebo Q4W est=-58.16 se=3.21 n=51/50 d=-3.61
+     eligibility: Inclusion Criteria: Japanese adult, on statin, with or without ezetimibe, with stable dose(s) for at least 4 weeks, fasting LDL-C greater than or equal to 115 mg/dL (3.0 mmol/L), fasting triglycerides less than or equal to 400 mg/dL (4.5 mmol/L); Exclusion Criteria: New York Heart Association (NYHA) class III or IV, poorly controlled hypertension, 
+  P3 NCT02392559: Trial Assessing Efficacy, Safety and Tolerability of Proprotein Convertase Subtilisin/Kexin Type 9 (PCSK9) Inh
+     conditions: ['Heterozygous Familial Hypercholesterolemia']
+     outcome: Percent Change From Baseline to Week 24 in LDL-C | Baseline, Week 24 | param LEAST_SQUARES_MEAN unit percent change
+     group values: [('Placebo', '-6.23'), ('EvoMab 420 mg QM', '-44.53')]
+     cmp: EvoMab 420 mg QM vs Placebo est=-38.3 se=3.66 n=104/53 d=-1.77
+     eligibility: Inclusion Criteria:  * Male or female ≥ 10 to ≤ 17 years of age (before 18th birthday) * Diagnosis of heterozygous familial hypercholesterolemia * On an approved statin with stable optimized dose for ≥ 4 weeks * Other lipid-lowering therapy stable for ≥ 4 weeks (fibrates must be stable for ≥ 6 weeks) * Fasting LDL-C ≥ 130 mg/dL (3.4 mmol/L) * Fasti
+
+=== [hba1c] miss=1.61  P2 d=2.16  adjusted=2.13  P3 d=0.51  dose_matched=False
+  P2 NCT02461589: Dose-finding of Semaglutide Administered Subcutaneously Once Daily Versus Placebo and Liraglutide in Subjects 
+     conditions: ['Diabetes', 'Diabetes Mellitus, Type 2']
+     outcome: Change in HbA1c (Glycosylated Haemoglobin) | Week 0, week 26 | param MEAN unit percentage of glycosylated haemoglobin
+     group values: [('Semaglutide 0.05 mg/Day', '-0.97'), ('Semaglutide 0.1 mg/Day', '-1.30'), ('Semaglutide 0.2 mg/Day', '-1.65'), ('Semaglutide 0.3 mg/Day', '-1.96'), ('Liraglutide 0.3 mg/Day', '-0.50'), ('Liraglutide 0.6 mg/Day', '-0.88')]
+     cmp: Semaglutide 0.05 mg/Day vs Placebo est=-1.04 se=0.135 n=64/129 d=-1.18
+     cmp: Semaglutide 0.1 mg/Day vs Placebo est=-1.34 se=0.135 n=63/129 d=-1.52
+     cmp: Semaglutide 0.2 mg/Day vs Placebo est=-1.69 se=0.135 n=65/129 d=-1.90
+     cmp: Semaglutide 0.3 mg/Day vs Placebo est=-1.86 se=0.133 n=63/129 d=-2.16
+     eligibility: Inclusion Criteria:  * Male or female, age at least 18 years at the time of signing informed consent. * Subjects should be on stable diabetes treatment consisting of diet and exercise with or without metformin (at least 1500 mg daily or maximum tolerated dose documented in the patient medical record) for at least 90 days prior to screening * HbA1c 
+  P3 NCT03021187: Efficacy and Safety of Oral Semaglutide Versus Placebo in Subjects With Type 2 Diabetes Mellitus Treated With 
+     conditions: ['Diabetes', 'Diabetes Mellitus, Type 2']
+     outcome: Change in HbA1c (Week 26) | Week 0, week 26 | param MEAN unit Percentage of HbA1c
+     group values: [('Oral Semaglutide 3 mg', '-0.5'), ('Oral Semaglutide 7 mg', '-1.0'), ('Oral Semaglutide 14 mg', '-1.3'), ('Placebo', '-0.1')]
+     cmp: Oral Semaglutide 3 mg vs Placebo est=-0.5 se=0.102 n=184/184 d=-0.51
+     cmp: Oral Semaglutide 7 mg vs Placebo est=-0.9 se=0.102 n=182/184 d=-0.92
+     cmp: Oral Semaglutide 14 mg vs Placebo est=-1.2 se=0.102 n=181/184 d=-1.23
+     cmp: Oral Semaglutide 3 mg vs Placebo est=-0.6 se=0.0765 n=184/184 d=-0.82
+     eligibility: Inclusion Criteria: - Informed consent obtained before any trial-related activities. Trial-related activities are any procedures that are carried out as part of the trial, including activities to determine suitability for the trial. - Male or female, age above or equal to 18 years at the time of signing informed consent. For Japan only: Male or fem
+
+=== [ldl] miss=1.54  P2 d=2.73  adjusted=2.69  P3 d=4.22  dose_matched=True
+  P2 NCT01375751: Reduction of Low-Density Lipoprotein Cholesterol (LDL-C) With PCSK9 Inhibition in Heterozygous Familial Hyperc
+     conditions: ['Hypercholesterolemia, Familial']
+     outcome: Percent Change From Baseline in Low-Density Lipoprotein Cholesterol (LDL-C) at Week 12 | Baseline and Week 12 | param LEAST_SQUARES_MEAN unit percent change
+     group values: [('Placebo', '1.12'), ('Evolocumab 350 mg', '-42.70'), ('Evolocumab 420 mg', '-55.24')]
+     cmp: Evolocumab 350 mg vs Placebo est=-43.82 se=3.92 n=55/56 d=-2.12
+     cmp: Evolocumab 420 mg vs Placebo est=-56.36 se=3.9 n=56/56 d=-2.73
+     eligibility: Inclusion Criteria:  * Male or female ≥ 18 to ≤ 75 years of age * Diagnosis of heterozygous familial hypercholesterolemia by having met the diagnostic criteria outlined by the Simon Broome Register Group (Scientific Steering Committee 1991) * On an approved statin, with or without ezetimibe, with stable dose(s) for at least 4 weeks * Fasting Low-De
+  P3 NCT03433755: Safety and Efficacy of Evolocumab in Addition to Optimal Stable Background Statin Therapy in Chinese Participa
+     conditions: ['Primary Hypercholesterolemia', 'Mixed Dyslipidemia']
+     outcome: Co-Primary Endpoint: Percent Change From Baseline in LDL-C: Mean of Weeks 10 and 12 | Baseline, Weeks 10 and 12 | param LEAST_SQUARES_MEAN unit percent change
+     group values: [('Placebo Q2W', '1.88'), ('Evolocumab 140 mg Q2W', '-68.86'), ('Placebo QM', '-0.36'), ('Evolocumab 420 mg QM', '-70.10')]
+     cmp: Evolocumab 140 mg Q2W vs Placebo Q2W est=-70.73 se=3.65 n=69/37 d=-3.95
+     cmp: Evolocumab 420 mg QM vs Placebo QM est=-69.74 se=3.41 n=71/35 d=-4.22
+     eligibility: Inclusion Criteria:  * Male or female ≥ 18 years of age at signing of informed consent form * On an approved statin, with or without ezetimibe, at optimal stable daily dose(s) for at least 4 weeks before LDL-C screening and, in the opinion of the investigator, not requiring uptitration * Fasting LDL-C as determined by central laboratory at screenin
+
+=== [ldl] miss=1.46  P2 d=2.43  adjusted=2.32  P3 d=0.86  dose_matched=True
+  P2 NCT04770389: Randomized Study of Obicetrapib in Combination With Ezetimibe
+     conditions: ['Dyslipidemias', 'High Cholesterol', 'Hypercholesterolemia']
+     outcome: Mean Percent Change in Low-Density Lipoprotein Cholesterol (LDL-C) From Baseline to Day 57: Obicetrapib in Combination W | 8 weeks | param MEAN unit percent change from baseline
+     group values: [('Combination Therapy', '-45.63'), ('Placebo', '-0.17')]
+     cmp: Combination Therapy vs Placebo est=-44.92 se=5.18 n=24/27 d=-2.43
+     eligibility: Inclusion Criteria:  * Understanding of the study procedures, willingness to adhere to the study schedules and diet, and agreement to participate in the study by giving written informed consent prior to Screening procedures * Men or women 18 to 70 years of age, inclusive * Women may be enrolled if all 3 of the following criteria are met: * They are
+  P3 NCT05142722: Randomized Study to Evaluate the Effect of Obicetrapib on Top of Maximum Tolerated Lipid-Modifying Therapies
+     conditions: ['Dyslipidemias', 'High Cholesterol', 'Hypercholesterolemia', 'Familial Hypercholesterolemia']
+     outcome: Percent Change in Low-Density Lipoprotein Cholesterol (LDL-C) From Baseline to Day 84 [PUC] | 84 Days | param LEAST_SQUARES_MEAN unit percent change from baseline
+     group values: [('Placebo', '2.70'), ('Obicetrapib 10mg', '-29.94')]
+     cmp: Obicetrapib 10mg vs Placebo est=-32.65 se=1.6 n=1679/842 d=-0.86
+     eligibility: Inclusion Criteria:  * Females may be enrolled if all 3 of the following criteria are met: * They are not pregnant; * They are not breastfeeding; and * They do not plan on becoming pregnant during the study; * Have underlying heterozygous familial hypercholesterolemia (HeFH) and/or a history of established ASCVD * Are on maximally tolerated lipid-m
+
+=== [ldl] miss=1.36  P2 d=2.91  adjusted=2.81  P3 d=4.17  dose_matched=True
+  P2 NCT01288469: Efficacy and Safety Evaluation of Alirocumab (SAR236553/REGN727) When Co-administered With High Dose of Atorva
+     conditions: ['Hypercholesterolemia']
+     outcome: Percent Change From Baseline in Calculated LDL-C at Week 8 - On-treatment Analysis | From Baseline to Week 8 (LOCF) | param LEAST_SQUARES_MEAN unit percent change
+     group values: [('Placebo + Atorvastatin 80 mg', '-17.3'), ('Alirocumab + Atorvastatin 10', '-66.2'), ('Alirocumab + Atorvastatin 80', '-73.2')]
+     cmp: Alirocumab + Atorvastatin 80 mg vs Placebo + Atorvastatin est=-55.82 se=5 n=30/29 d=-2.91
+     eligibility: Inclusion criteria:  \- Participants receiving a lipid-lowering treatment other than atorvastatin/ or not at stable dose of atorvastatin 10 mg for at least 6 weeks prior to screening, or drug naive participants with primary hypercholesterolemia if they are likely to have low-density lipoprotein cholesterol (LDL-C) ≥ 100 mg/dL (≥ 2.59 mmol/L) at the
+  P3 NCT02107898: Efficacy and Safety Evaluation of Alirocumab in Patients With Heterozygous Familial Hypercholesterolemia or Hi
+     conditions: ['Hypercholesterolemia']
+     outcome: Percent Change From Baseline in Calculated LDL-C at Week 24 - Intent-to-Treat (ITT Analysis) | From Baseline to Week 24 | param LEAST_SQUARES_MEAN unit percent change
+     group values: [('Placebo Q2W', '1.6'), ('Alirocumab 75 mg/Up to 150 m', '-62.5')]
+     cmp: Alirocumab 75 mg/Up to 150 mg Q2 vs Placebo Q2W est=-64.1 se=2.22 n=143/72 d=-4.17
+     eligibility: Inclusion criteria:  Participants with heterozygous familial hypercholesterolemia or non-familial hypercholesterolemia who were not adequately controlled with a stable daily dose of statin with or without other lipid modifying therapy, at stable dose prior to the screening visit (Week -3).  Exclusion criteria:  1. LDL-C \<100 mg/dL (\<2.59 mmol/L) 
+
+=== [hba1c] miss=1.03  P2 d=1.52  adjusted=1.44  P3 d=0.41  dose_matched=True
+  P2 NCT00972244: Trial to Evaluate the Efficacy and Safety of Dapagliflozin in Japanese Type 2 Diabetes Mellitus Patients
+     conditions: ['Type 2 Diabetes Mellitus']
+     outcome: Adjusted Mean Change in HbA1c Levels | Baseline to Week 12 | param LEAST_SQUARES_MEAN unit percent
+     group values: [('1mg Dapagliflozin', '-0.12'), ('2.5mg Dapagliflozin', '-0.10'), ('5mg Dapagliflozin', '-0.37'), ('10mg Dapagliflozin', '-0.44'), ('Placebo', '0.35')]
+     cmp: 1mg Dapagliflozin vs Placebo est=-0.47 se=0.0987 n=59/52 d=-0.91
+     cmp: 2.5mg Dapagliflozin vs Placebo est=-0.45 se=0.101 n=54/52 d=-0.87
+     cmp: 5mg Dapagliflozin vs Placebo est=-0.72 se=0.099 n=58/52 d=-1.39
+     cmp: 10mg Dapagliflozin vs Placebo est=-0.79 se=0.102 n=52/52 d=-1.52
+     eligibility: Inclusion Criteria:  * Japanese Subjects with type 2 diabetes mellitus. * Strictly/relatively treatment naïve Subjects with HbA1c ≥ 7.0% and ≤ 10%, or Subjects treated with single or two (less than half of the approved maximal dose for each) oral anti-hyperglycaemic agent with HbA1c ≤ 8%. * Provision of informed consent.  Exclusion Criteria:  * Hav
+  P3 NCT02413398: A Study to Evaluate the Effect of Dapagliflozin on Blood Glucose Level and Renal Safety in Patients With Type 
+     conditions: ['Type 2 Diabetes Mellitus']
+     outcome: Adjusted Mean Change From Baseline in Hemoglobin A1c (HbA1c) at Week 24 | Baseline, Week 24 | param MEAN unit percent
+     group values: [('Dapagliflozin', '-0.37'), ('Placebo', '-0.03')]
+     cmp: Dapagliflozin vs Placebo est=-0.34 se=0.1 n=142/134 d=-0.41
+     eligibility: Inclusion Criteria:  * Female or male aged ≥18 years and \<75 years. * History of T2DM for more than 12 months. * Inadequate glycemic control, defined as HbA1c ≥7.0% and ≤11% * Stable anti-diabetic treatment regimen * Renal impairment: CKD 3A  Exclusion Criteria:  * Women of childbearing potential who are unwilling or unable to use an acceptable me
+
+=== [hba1c] miss=0.96  P2 d=1.21  adjusted=1.16  P3 d=0.20  dose_matched=True
+  P2 NCT01012037: Linagliptin 2.5 mg Twice Daily Versus 5 mg Once Daily as add-on Therapy to Twice Daily Metformin in Type 2 Dia
+     conditions: ['Diabetes Mellitus, Type 2']
+     outcome: HbA1c Change From Baseline at Week 12 | Baseline and week 12 | param MEAN unit percent
+     group values: [('Placebo', '0.28'), ('Lina 2.5 Twice Daily (Bid)', '-0.46'), ('Lina 5 Once Daily (qd)', '-0.52')]
+     cmp: Lina 2.5 Twice Daily (Bid) vs Placebo est=-0.74 se=0.11 n=214/43 d=-1.12
+     cmp: Lina 5 Once Daily (qd) vs Placebo est=-0.8 se=0.11 n=221/43 d=-1.21
+     eligibility: Inclusion criteria  1. Diagnosis of type 2 diabetes mellitus. 2. Current treatment with metformin alone (\>/= 1500 mg or maximally tolerated dose) or metformin plus 1 other antidiabetic drug. Metformin must be administered in twice daily dosing regimen. Patients taking metformin three times daily can be included if posology is switched to twice dai
+  P3 NCT03429543: Diabetes Study of Linagliptin and Empagliflozin in Children and Adolescents (DINAMO)TM
+     conditions: ['Diabetes Mellitus, Type 2']
+     outcome: Change in Glycated Haemoglobin (HbA1c) (%) From Baseline to the End of 26 Weeks - DINAMOᵀᴹ | Baseline (Day 1) and week 26 of treatment. | param LEAST_SQUARES_MEAN unit Percent change
+     group values: [('Placebo - DINAMOᵀᴹ (TG1, TG2', 'NA'), ('Linagliptin 5 mg - DINAMOᵀᴹ ', '0.33'), ('Empagliflozin Pooled (10 mg ', '-0.17'), ('Empagliflozin 10 mg - DINAMO', '-0.49'), ('Empagliflozin 10 mg - DINAMO', '0.14')]
+     cmp: Linagliptin 5 mg - DINAMOᵀᴹ (TG1 vs Placebo - DINAMOᵀᴹ (TG est=-0.34 se=0.33 n=52/53 d=-0.20
+     cmp: Empagliflozin Pooled (10 mg and  vs Placebo - DINAMOᵀᴹ (TG est=-0.84 se=0.33 n=52/53 d=-0.50
+     cmp: Empagliflozin 10 mg - DINAMOᵀᴹ & vs Placebo - DINAMOᵀᴹ (TG est=-0.52 se=0.4 n=41/53 d=-0.27
+     cmp: Empagliflozin 10 mg - DINAMOᵀᴹ ( vs Placebo - DINAMOᵀᴹ (TG est=-1.18 se=0.37 n=39/53 d=-0.67
+     eligibility: Inclusion Criteria:  * Patients aged 10 to 17 years (inclusive) at the time of randomisation (Visit 2) * Male and female patients * Women of childbearing potential (WOCBP) must be ready and able to use highly effective methods of birth control per ICH M3 (R2) that result in a low failure rate of less than 1% per year when used consistently and corr
+
+=== [hba1c] miss=0.91  P2 d=0.86  adjusted=0.82  P3 d=-0.09  dose_matched=True
+  P2 NCT01217073: A Dose-Range Finding Study in Participants With Type 2 Diabetes (MK-3102-006)
+     conditions: ['Type 2 Diabetes Mellitus']
+     outcome: Change From Baseline in Plasma A1C Levels at Week 12 | Baseline (Week 0) and Week 12 | param LEAST_SQUARES_MEAN unit Percent
+     group values: [('Omarigliptin 0.25 mg (Base)', '-0.14'), ('Omarigliptin 1 mg (Base)', '-0.36'), ('Omarigliptin 3 mg (Base)', '-0.35'), ('Omarigliptin 10 mg (Base)', '-0.53'), ('Omarigliptin 25 mg (Base)', '-0.57'), ('Placebo (Base)', '0.14')]
+     cmp: Omarigliptin 25 mg (Base) vs Placebo (Base) est=-0.71 se=0.11 n=114/113 d=-0.86
+     cmp: Omarigliptin 10 mg (Base) vs Placebo (Base) est=-0.67 se=0.11 n=115/113 d=-0.81
+     cmp: Omarigliptin 3 mg (Base) vs Placebo (Base) est=-0.49 se=0.11 n=114/113 d=-0.59
+     cmp: Omarigliptin 1 mg (Base) vs Placebo (Base) est=-0.5 se=0.11 n=115/113 d=-0.60
+     eligibility: Inclusion Criteria:  The prospective participant must meet, at least, all of the criteria below (among others determined by the study staff) to be eligible for study participation.  The participant:  * Has type 2 diabetes mellitus and is between 18 and 70 years of age; for Japan, 20 to 70 years of age; * Has a body mass index (BMI) \> 20 kg/m\^2 an
+  P3 NCT01814748: A Study of the Safety and Efficacy of Omarigliptin (MK-3102) in ≥18 and <45 Year-Old Participants With Type 2 
+     conditions: ['Diabetes Mellitus']
+     outcome: Change From Baseline in A1C at Week 24 | Baseline and Week 24 | param LEAST_SQUARES_MEAN unit Percent
+     group values: [('Omarigliptin 25 mg', '-0.33'), ('Placebo', '-0.45')]
+     cmp: Omarigliptin 25 mg vs Placebo est=0.12 se=0.191 n=102/101 d=0.09
+     eligibility: Inclusion Criteria:  * Has type 2 diabetes mellitus * Currently not on an antihyperglycemic agent (AHA) for at least the past 12 weeks and has not been treated with omarigliptin at any time prior to study participation * Participant is one of the following:    1. Male   2. Female who is not of reproductive potential   3. Female of reproductive pote

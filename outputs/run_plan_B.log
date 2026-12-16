@@ -1,0 +1,21 @@
+1 intake
+  [intake] HTTP 503, waiting 10s
+2 search
+  169 candidates from 24445 trials; screening top 40
+3 population shift (effect modifiers)
+4 screening
+5 extraction + 6 statistics
+7 report
+
+=== dapagliflozin_ckd3a / plan_B.md -> D:\HopeAI\priorcheck\outputs\dapagliflozin_ckd3a\plan_B
+screened 40 trials; used for effect 25, variability 36, dropout 36, placebo 28
+intake unverified quotes: 0; screening quotes verified: 39/40
+effect: planned 0.79 | prior none: Phase 2 result carried to the target population k=1 mean=nan | Phase 2 0.79 -> translated 0.59 | posterior 0.31 ± 0.20 | P(>= planned) 1% -> Unsupported
+SD: planned 0.9 | {'k': 31, 'basis': 'all comparable', 'median': 0.7625624154705457, 'p10': 0.6277220893860536, 'p90': 0.9263676511002079, 'p_at_least_as_favorable': 0.8624542441000151, 'label': 'Supported'}
+loss: planned 0.05 | {'k': 36, 'median': 0.10105854620419528, 'p_at_least_as_favorable': 0.05994342891168586, 'label': 'Unsupported', 'caveat': "registry measure is 'did not complete the study'; the plan's definition may differ"}
+designed power 83% | realistic assurance 32% | sensitivity {"effect -> evidence-based": 0.21, "sd -> evidence-based": 0.93, "loss -> evidence-based": 0.82}
+required: {'target': 0.8, 'n_per_arm_for_target_power_at_realistic_effect': 93, 'n_randomized_total_power': 207, 'n_per_arm_for_target_assurance': 250, 'n_randomized_total_assurance': 557, 'max_assurance_any_n': 0.9300177193910294}
+population shift: major - The planned Phase 3 trial shifts to a population with moderate renal impairment (CKD 3A), which is expected to substantially reduce the glycemic efficacy of the SGLT2 inhibitor dapagliflozin compared to the Phase 2 population.
+report numbers not found in results: []
+
+BACKTEST (hidden from the pipeline): actual Phase 3 effect 0.34 (SE 0.1); PriorCheck 80% interval 0.05 to 0.57; planned 0.79
